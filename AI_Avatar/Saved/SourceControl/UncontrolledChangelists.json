@@ -1,0 +1,14 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Solid-Principle/AI-Avatar/AI_Avatar/Content/StarterContent/Audio/Collapse01.uasset",
+				"C:/Solid-Principle/AI-Avatar/AI_Avatar/Content/FirstPerson/Input/IMC_Default.uasset",
+				"C:/Solid-Principle/AI-Avatar/AI_Avatar/Content/FirstPerson/Input/IMC_Weapons.uasset"
+			]
+		}
+	]
+}
