@@ -1627,3 +1627,625 @@ emotion_response: "Joy Trust Anticipation"
 [2026.01.26-13.22.59:556][725]LogSlate: Window 'Message' being destroyed
 [2026.01.26-13.22.59:573][725]Message dialog closed, result: No, title: Message, text: FirstPersonMap already exists. Do you want to replace it?
 [2026.01.26-13.23.06:499][725]LogSlate: Window 'Save Level As' being destroyed
+[2026.01.26-13.46.34:121][ 80]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.01.26-13.46.34:210][ 80]LogContentBundle: [Container: FirstPersonMap] Generating Streaming for 0 Content Bundles.
+[2026.01.26-13.46.34:253][ 80]LogWorldPartition: Display: GenerateStreaming started...
+[2026.01.26-13.46.34:254][ 80]LogWorldPartition: Display: GetPartitionedActors started...
+[2026.01.26-13.46.34:255][ 80]LogWorldPartition: Display: GetPartitionedActors took 1 ms (total: 2 ms)
+[2026.01.26-13.46.34:275][ 80]LogWorldPartition: Display: GenerateStreaming took 23 ms (total: 25 ms)
+[2026.01.26-13.46.34:306][ 80]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.01.26-13.46.34:322][ 80]PIE: New page: PIE session: FirstPersonMap (26 Jan 2026, 15:46:34)
+[2026.01.26-13.46.34:342][ 80]LogPlayLevel: Creating play world package: /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.01.26-13.46.34:768][ 80]LogPlayLevel: PIE: StaticDuplicateObject took: (0.423646s)
+[2026.01.26-13.46.34:768][ 80]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Maps/FirstPersonMap.FirstPersonMap to /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap (0.426912s)
+[2026.01.26-13.46.34:798][ 80]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.01.26-13.46.34:836][ 80]LogAIModule: Creating AISystem for world FirstPersonMap
+[2026.01.26-13.46.34:881][ 80]LogWorldPartition: ULevel::OnLevelLoaded(FirstPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, bIsValidLevelInstance=0, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=0)
+[2026.01.26-13.46.34:883][ 80]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.01.26-13.46.34:883][ 80]LogWorldPartition: UWorldPartition::Initialize(Asset=FirstPersonMap, IsEditor=0, bPIEWorldTravel=0 IsGame=0, IsCooking=0)
+[2026.01.26-13.46.34:888][ 80]LogContentBundle: [Container: FirstPersonMap] Creating new contrainer.
+[2026.01.26-13.46.34:897][ 80]LogWorldPartition: Display: WorldPartition initialize took 14 ms (total: 9.51 sec)
+[2026.01.26-13.46.34:901][ 80]LogPlayLevel: PIE: World Init took: (0.132026s)
+[2026.01.26-13.46.35:515][ 80]LogUObjectHash: Compacting FUObjectHashTables data took  16.91ms
+[2026.01.26-13.46.35:609][ 80]ConvaiSubsystemLog: gRPC Creating Channel...
+[2026.01.26-13.46.35:621][ 80]ConvaiSubsystemLog: UConvaiSubsystem Started
+[2026.01.26-13.46.35:621][ 80]ConvaiSubsystemLog: Start Run
+[2026.01.26-13.46.35:625][ 80]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2026.01.26-13.46.35:628][ 80]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.01.26-13.46.35:630][ 80]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.01.26-13.46.35:630][ 80]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.01.26-13.46.35:630][ 80]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.01.26-13.46.35:630][ 80]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.01.26-13.46.35:630][ 80]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2026.01.26-13.46.35:630][ 80]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.01.26-13.46.35:631][ 80]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.01.26-13.46.35:636][ 80]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.01.26-13.46.35:636][ 80]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.01.26-13.46.35:636][ 80]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.01.26-13.46.35:645][ 80]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.01.26-13.46.35:726][ 80]LogAudioMixer: Display: Using Audio Hardware Device Speakers (2- Realtek(R) Audio)
+[2026.01.26-13.46.35:738][ 80]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.01.26-13.46.35:738][ 80]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.01.26-13.46.35:739][ 80]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.01.26-13.46.35:751][ 80]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=3
+[2026.01.26-13.46.35:752][ 80]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2026.01.26-13.46.35:758][ 80]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2026.01.26-13.46.35:758][ 80]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=3
+[2026.01.26-13.46.35:759][ 80]LogInit: FAudioDevice initialized.
+[2026.01.26-13.46.35:759][ 80]LogAudio: Display: Audio Device (ID: 3) registered with world 'FirstPersonMap'.
+[2026.01.26-13.46.35:800][ 80]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.01.26-13.46.36:025][ 80]LogWorld: Bringing World /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap up for play (max tick rate 60) at 2026.01.26-14.46.36
+[2026.01.26-13.46.36:034][ 80]LogBlueprintUserMessages: [BP_Jesse_C_UAID_7CD30A82346704B902_1365696559] No Lip Sync component found - To enable lipsync please add the FaceSync component to your character.
+[2026.01.26-13.46.36:043][ 80]LogWorld: Bringing up level for play took: 0.240526
+[2026.01.26-13.46.36:067][ 80]LogOnline: OSS: Created online subsystem instance for: :Context_10
+[2026.01.26-13.46.36:088][ 80]LogVoiceEncode: Display: EncoderVersion: libopus unknown
+[2026.01.26-13.46.36:091][ 80]LogOnlineVoice: OSS: StopLocalVoiceProcessing(0) returned 0xFFFFFFFF
+[2026.01.26-13.46.36:091][ 80]LogOnlineVoice: OSS: Stopping networked voice for user: 0
+[2026.01.26-13.46.36:144][ 80]ConvaiPlayerLog: UConvaiPlayerComponent: Found submix "AudioInput"
+[2026.01.26-13.46.36:166][ 80]LogWorldPartition: New Streaming Source: PlayerController_0 -> Position: X=900.000 Y=850.000 Z=98.338
+[2026.01.26-13.46.36:187][ 80]Cmd: voice.MicNoiseGateThreshold  0.01
+[2026.01.26-13.46.36:213][ 80]voice.MicNoiseGateThreshold = "0.01"
+[2026.01.26-13.46.36:213][ 80]Cmd: voice.SilenceDetectionThreshold 0.001
+[2026.01.26-13.46.36:214][ 80]voice.SilenceDetectionThreshold = "0.001"
+[2026.01.26-13.46.36:217][ 80]PIE: Server logged in
+[2026.01.26-13.46.36:219][ 80]PIE: Play in editor total start time 2,014 seconds.
+[2026.01.26-13.46.36:684][ 81]LogBlueprintUserMessages: [MicSettings_WB_C_0] Device Set Succesfully
+[2026.01.26-13.47.14:039][335]ConvaiPlayerLog: Started Talking
+[2026.01.26-13.47.14:105][335]ConvaiAudioLog: Using Default Device as Audio capture device with NumChannels:2 and SampleRate:48000
+[2026.01.26-13.47.14:364][335]ConvaiSubsystemLog: Warning: gRPC channel not ready yet.. Current State: GRPC_CHANNEL_IDLE
+[2026.01.26-13.47.14:505][336]ConvaiPlayerLog: Finished Talking
+[2026.01.26-13.47.18:015][361]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> LockAlways
+[2026.01.26-13.47.18:015][361]LogViewport: Display: Viewport HideCursorDuringCapture Changed, False -> True
+[2026.01.26-13.47.18:016][361]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.01.26-13.47.20:520][378]ConvaiGRPCLog: GRPC GetResponse stream initialized
+[2026.01.26-13.47.20:526][378]ConvaiGRPCLog: request: get_response_config {
+  character_id: "ea6ea19e-ca0e-11f0-8245-42010a7be027"
+  api_key: "5ff1f80b5ca3741d51e90a2fc9cacebd"
+  session_id: "-1"
+  audio_config {
+    sample_rate_hertz: 16000
+  }
+  action_config {
+    actions: "Moves To"
+    actions: "Follows"
+    actions: "None"
+    actions: "Stops"
+    actions: "Waits for <time in seconds or character>"
+    characters {
+      name: "John"
+    }
+    characters {
+      name: "Guest"
+    }
+    characters {
+      name: "Player"
+    }
+    objects {
+    }
+    classification: "multistep"
+  }
+  speaker: "Player"
+}
+
+[2026.01.26-13.47.20:527][379]ConvaiGRPCLog: stream_handler->WritesDone
+[2026.01.26-13.47.20:527][379]ConvaiGRPCLog: OnStreamWrite Done Writing
+[2026.01.26-13.47.20:527][379]ConvaiGRPCLog: OnStreamWriteDone
+[2026.01.26-13.47.20:527][379]ConvaiGRPCLog: NumberOfAudioBytesSent 0
+[2026.01.26-13.47.21:069][382]ConvaiGRPCLog: stream_handler->Finish
+[2026.01.26-13.47.21:069][382]ConvaiGRPCLog: Warning: OnStreamFinish: Status:Not Ok | Debug Log: | Error message:No audio data received. Please check your audio input device / microphone. | Error Details:	JNo audio data received. Please check your audio input device / microphone. | Error Code:9 | Character ID:ea6ea19e-ca0e-11f0-8245-42010a7be027 | Session ID:-1
+[2026.01.26-13.47.21:071][382]ConvaiChatbotComponentLog: Warning: UConvaiChatbotComponent Get Response Failed!
+[2026.01.26-13.47.21:071][382]ConvaiChatbotComponentLog: UConvaiChatbotComponent Request Finished!
+[2026.01.26-13.47.33:268][463]LogViewport: Display: Viewport MouseLockMode Changed, LockAlways -> LockOnCapture
+[2026.01.26-13.47.33:268][463]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> CapturePermanently
+[2026.01.26-13.47.33:268][463]ConvaiPlayerLog: Warning: SendText: Text is empty
+[2026.01.26-13.47.36:859][487]ConvaiPlayerLog: Started Talking
+[2026.01.26-13.47.36:920][487]ConvaiAudioLog: Using Default Device as Audio capture device with NumChannels:2 and SampleRate:48000
+[2026.01.26-13.47.36:922][487]ConvaiGRPCLog: GRPC GetResponse stream initialized
+[2026.01.26-13.47.36:922][487]ConvaiGRPCLog: request: get_response_config {
+  character_id: "ea6ea19e-ca0e-11f0-8245-42010a7be027"
+  api_key: "5ff1f80b5ca3741d51e90a2fc9cacebd"
+  session_id: "-1"
+  audio_config {
+    sample_rate_hertz: 16000
+  }
+  action_config {
+    actions: "Moves To"
+    actions: "Follows"
+    actions: "None"
+    actions: "Stops"
+    actions: "Waits for <time in seconds or character>"
+    characters {
+      name: "John"
+    }
+    characters {
+      name: "Guest"
+    }
+    characters {
+      name: "Player"
+    }
+    objects {
+    }
+    classification: "multistep"
+  }
+  speaker: "Player"
+}
+
+[2026.01.26-13.47.37:025][489]LogAudioMixer: Warning: Audio Thread Command from InitSource() took 1.277800 milleseconds to execute
+[2026.01.26-13.47.38:353][497]ConvaiPlayerLog: Finished Talking
+[2026.01.26-13.47.38:354][497]ConvaiGRPCLog: stream_handler->WritesDone
+[2026.01.26-13.47.38:354][497]ConvaiGRPCLog: OnStreamWrite Done Writing
+[2026.01.26-13.47.38:354][497]ConvaiGRPCLog: OnStreamWriteDone
+[2026.01.26-13.47.38:354][497]ConvaiGRPCLog: NumberOfAudioBytesSent 33446
+[2026.01.26-13.47.40:615][513]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Serenity"
+
+[2026.01.26-13.47.40:972][515]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Serenity"
+
+[2026.01.26-13.47.40:973][515]ConvaiAudioStreamerLog: New SampleRate: 44100
+[2026.01.26-13.47.40:973][515]ConvaiAudioStreamerLog: New Channels: 1
+[2026.01.26-13.47.41:327][517]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Serenity"
+
+[2026.01.26-13.47.41:400][518]ConvaiGRPCLog: GetResponse SequenceString: None
+[2026.01.26-13.47.41:402][518]ConvaiGRPCLog: Action: None
+[2026.01.26-13.47.42:057][522]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Admiration Ecstasy Interest"
+
+[2026.01.26-13.47.42:588][526]ConvaiGRPCLog: stream_handler->Finish
+[2026.01.26-13.47.42:588][526]ConvaiGRPCLog: OnStreamFinish
+[2026.01.26-13.47.42:588][526]ConvaiChatbotComponentLog: UConvaiChatbotComponent Request Finished!
+[2026.01.26-13.47.46:364][551]ConvaiPlayerLog: Started Talking
+[2026.01.26-13.47.46:432][551]ConvaiAudioLog: Using Default Device as Audio capture device with NumChannels:2 and SampleRate:48000
+[2026.01.26-13.47.46:432][551]ConvaiGRPCLog: GRPC GetResponse stream initialized
+[2026.01.26-13.47.46:432][551]ConvaiGRPCLog: request: get_response_config {
+  character_id: "ea6ea19e-ca0e-11f0-8245-42010a7be027"
+  api_key: "5ff1f80b5ca3741d51e90a2fc9cacebd"
+  session_id: "90b674d317ad48a2f86810a5ef207f4e"
+  audio_config {
+    sample_rate_hertz: 16000
+  }
+  action_config {
+    actions: "Moves To"
+    actions: "Follows"
+    actions: "None"
+    actions: "Stops"
+    actions: "Waits for <time in seconds or character>"
+    characters {
+      name: "John"
+    }
+    characters {
+      name: "Guest"
+    }
+    characters {
+      name: "Player"
+    }
+    objects {
+    }
+    classification: "multistep"
+  }
+  speaker: "Player"
+}
+
+[2026.01.26-13.47.48:892][568]ConvaiPlayerLog: Finished Talking
+[2026.01.26-13.47.48:893][568]ConvaiGRPCLog: stream_handler->WritesDone
+[2026.01.26-13.47.48:893][568]ConvaiGRPCLog: OnStreamWrite Done Writing
+[2026.01.26-13.47.48:893][568]ConvaiGRPCLog: OnStreamWriteDone
+[2026.01.26-13.47.48:893][568]ConvaiGRPCLog: NumberOfAudioBytesSent 66210
+[2026.01.26-13.47.50:688][580]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Distraction"
+
+[2026.01.26-13.47.51:159][583]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Distraction"
+
+[2026.01.26-13.47.51:826][588]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Distraction"
+
+[2026.01.26-13.47.51:997][589]ConvaiGRPCLog: GetResponse SequenceString: None
+[2026.01.26-13.47.51:997][589]ConvaiGRPCLog: Action: None
+[2026.01.26-13.47.52:676][594]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Acceptance Serenity Interest Distraction"
+
+[2026.01.26-13.47.53:221][597]ConvaiGRPCLog: stream_handler->Finish
+[2026.01.26-13.47.53:221][597]ConvaiGRPCLog: OnStreamFinish
+[2026.01.26-13.47.53:221][597]ConvaiChatbotComponentLog: UConvaiChatbotComponent Request Finished!
+[2026.01.26-13.48.11:460][716]ConvaiGRPCLog: Destroying UConvaiGRPCGetResponseProxy...
+[2026.01.26-13.48.11:460][716]ConvaiGRPCLog: Destroying UConvaiGRPCGetResponseProxy...
+[2026.01.26-13.48.11:460][716]ConvaiGRPCLog: Destroying UConvaiGRPCGetResponseProxy...
+[2026.01.26-13.48.12:777][725]ConvaiPlayerLog: Started Talking
+[2026.01.26-13.48.12:832][725]ConvaiAudioLog: Using Default Device as Audio capture device with NumChannels:2 and SampleRate:48000
+[2026.01.26-13.48.12:832][725]ConvaiGRPCLog: GRPC GetResponse stream initialized
+[2026.01.26-13.48.12:833][725]ConvaiGRPCLog: request: get_response_config {
+  character_id: "ea6ea19e-ca0e-11f0-8245-42010a7be027"
+  api_key: "5ff1f80b5ca3741d51e90a2fc9cacebd"
+  session_id: "90b674d317ad48a2f86810a5ef207f4e"
+  audio_config {
+    sample_rate_hertz: 16000
+  }
+  action_config {
+    actions: "Moves To"
+    actions: "Follows"
+    actions: "None"
+    actions: "Stops"
+    actions: "Waits for <time in seconds or character>"
+    characters {
+      name: "John"
+    }
+    characters {
+      name: "Guest"
+    }
+    characters {
+      name: "Player"
+    }
+    objects {
+    }
+    classification: "multistep"
+  }
+  speaker: "Player"
+}
+
+[2026.01.26-13.48.16:143][748]ConvaiPlayerLog: Finished Talking
+[2026.01.26-13.48.16:143][748]ConvaiGRPCLog: stream_handler->WritesDone
+[2026.01.26-13.48.16:143][748]ConvaiGRPCLog: OnStreamWrite Done Writing
+[2026.01.26-13.48.16:144][748]ConvaiGRPCLog: OnStreamWriteDone
+[2026.01.26-13.48.16:144][748]ConvaiGRPCLog: NumberOfAudioBytesSent 92150
+[2026.01.26-13.48.21:250][783]ConvaiGRPCLog: GetResponse SequenceString: None
+[2026.01.26-13.48.21:250][783]ConvaiGRPCLog: Action: None
+[2026.01.26-13.48.21:850][787]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Serenity Acceptance"
+
+[2026.01.26-13.48.22:398][791]ConvaiGRPCLog: stream_handler->Finish
+[2026.01.26-13.48.22:398][791]ConvaiGRPCLog: OnStreamFinish
+[2026.01.26-13.48.22:398][791]ConvaiChatbotComponentLog: UConvaiChatbotComponent Request Finished!
+[2026.01.26-13.48.42:401][925]ConvaiPlayerLog: Started Talking
+[2026.01.26-13.48.42:453][925]ConvaiAudioLog: Using Default Device as Audio capture device with NumChannels:2 and SampleRate:48000
+[2026.01.26-13.48.42:453][925]ConvaiGRPCLog: GRPC GetResponse stream initialized
+[2026.01.26-13.48.42:453][925]ConvaiGRPCLog: request: get_response_config {
+  character_id: "ea6ea19e-ca0e-11f0-8245-42010a7be027"
+  api_key: "5ff1f80b5ca3741d51e90a2fc9cacebd"
+  session_id: "90b674d317ad48a2f86810a5ef207f4e"
+  audio_config {
+    sample_rate_hertz: 16000
+  }
+  action_config {
+    actions: "Moves To"
+    actions: "Follows"
+    actions: "None"
+    actions: "Stops"
+    actions: "Waits for <time in seconds or character>"
+    characters {
+      name: "John"
+    }
+    characters {
+      name: "Guest"
+    }
+    characters {
+      name: "Player"
+    }
+    objects {
+    }
+    classification: "multistep"
+  }
+  speaker: "Player"
+}
+
+[2026.01.26-13.48.47:225][958]ConvaiPlayerLog: Finished Talking
+[2026.01.26-13.48.47:225][958]ConvaiGRPCLog: stream_handler->WritesDone
+[2026.01.26-13.48.47:226][958]ConvaiGRPCLog: OnStreamWrite Done Writing
+[2026.01.26-13.48.47:226][958]ConvaiGRPCLog: OnStreamWriteDone
+[2026.01.26-13.48.47:226][958]ConvaiGRPCLog: NumberOfAudioBytesSent 139930
+[2026.01.26-13.48.49:253][972]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Surprise"
+
+[2026.01.26-13.48.49:842][976]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Surprise"
+
+[2026.01.26-13.48.50:306][980]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Surprise"
+
+[2026.01.26-13.48.50:459][981]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Surprise"
+
+[2026.01.26-13.48.51:274][986]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Surprise"
+
+[2026.01.26-13.48.51:786][990]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Surprise"
+
+[2026.01.26-13.48.51:819][990]ConvaiGRPCLog: GetResponse SequenceString: None
+[2026.01.26-13.48.51:819][990]ConvaiGRPCLog: Action: None
+[2026.01.26-13.48.52:670][996]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Anticipation Joy Surprise Acceptance"
+
+[2026.01.26-13.48.53:099][999]ConvaiGRPCLog: stream_handler->Finish
+[2026.01.26-13.48.53:100][999]ConvaiGRPCLog: OnStreamFinish
+[2026.01.26-13.48.53:100][999]ConvaiChatbotComponentLog: UConvaiChatbotComponent Request Finished!
+[2026.01.26-13.49.02:935][ 64]ConvaiPlayerLog: Started Talking
+[2026.01.26-13.49.03:014][ 64]ConvaiAudioLog: Using Default Device as Audio capture device with NumChannels:2 and SampleRate:48000
+[2026.01.26-13.49.03:015][ 64]ConvaiGRPCLog: GRPC GetResponse stream initialized
+[2026.01.26-13.49.03:015][ 64]ConvaiGRPCLog: request: get_response_config {
+  character_id: "ea6ea19e-ca0e-11f0-8245-42010a7be027"
+  api_key: "5ff1f80b5ca3741d51e90a2fc9cacebd"
+  session_id: "90b674d317ad48a2f86810a5ef207f4e"
+  audio_config {
+    sample_rate_hertz: 16000
+  }
+  action_config {
+    actions: "Moves To"
+    actions: "Follows"
+    actions: "None"
+    actions: "Stops"
+    actions: "Waits for <time in seconds or character>"
+    characters {
+      name: "John"
+    }
+    characters {
+      name: "Guest"
+    }
+    characters {
+      name: "Player"
+    }
+    objects {
+    }
+    classification: "multistep"
+  }
+  speaker: "Player"
+}
+
+[2026.01.26-13.49.12:179][126]ConvaiPlayerLog: Finished Talking
+[2026.01.26-13.49.12:181][126]ConvaiGRPCLog: stream_handler->WritesDone
+[2026.01.26-13.49.12:182][126]ConvaiGRPCLog: OnStreamWrite Done Writing
+[2026.01.26-13.49.12:182][126]ConvaiGRPCLog: OnStreamWriteDone
+[2026.01.26-13.49.12:182][126]ConvaiGRPCLog: NumberOfAudioBytesSent 281220
+[2026.01.26-13.49.12:620][129]ConvaiGRPCLog: Destroying UConvaiGRPCGetResponseProxy...
+[2026.01.26-13.49.12:620][129]ConvaiGRPCLog: Destroying UConvaiGRPCGetResponseProxy...
+[2026.01.26-13.49.14:846][145]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Surprise"
+
+[2026.01.26-13.49.15:982][152]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Surprise"
+
+[2026.01.26-13.49.19:685][178]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Surprise"
+
+[2026.01.26-13.49.20:392][182]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Surprise"
+
+[2026.01.26-13.49.20:423][183]ConvaiGRPCLog: GetResponse SequenceString: None
+[2026.01.26-13.49.20:423][183]ConvaiGRPCLog: Action: None
+[2026.01.26-13.49.21:372][189]ConvaiGRPCLog: GetResponse EmotionResponseDebug: session_id: "90b674d317ad48a2f86810a5ef207f4e"
+emotion_response: "Trust Joy Interest Distraction"
+
+[2026.01.26-13.49.21:798][192]ConvaiGRPCLog: stream_handler->Finish
+[2026.01.26-13.49.21:798][192]ConvaiGRPCLog: OnStreamFinish
+[2026.01.26-13.49.21:798][192]ConvaiChatbotComponentLog: UConvaiChatbotComponent Request Finished!
+[2026.01.26-13.50.01:346][457]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.26-13.50.01:347][457]LogWorld: BeginTearingDown for /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.01.26-13.50.01:366][457]ConvaiSubsystemLog: UConvaiSubsystem Stopped
+[2026.01.26-13.50.01:366][457]ConvaiSubsystemLog: End Run
+[2026.01.26-13.50.01:366][457]LogWorld: UWorld::CleanupWorld for FirstPersonMap, bSessionEnded=true, bCleanupResources=true
+[2026.01.26-13.50.01:377][457]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.26-13.50.01:381][457]LogContentBundle: [Container: FirstPersonMap] Deleting container.
+[2026.01.26-13.50.01:682][457]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.01.26-13.50.01:694][457]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.26-13.50.01:760][457]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.26-13.50.01:770][457]ConvaiChatbotComponentLog: Cleanup
+[2026.01.26-13.50.01:775][457]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3
+[2026.01.26-13.50.01:779][457]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3
+[2026.01.26-13.50.01:790][457]ConvaiGRPCLog: Destroying UConvaiGRPCGetResponseProxy...
+[2026.01.26-13.50.01:943][457]LogUObjectHash: Compacting FUObjectHashTables data took   3.28ms
+[2026.01.26-13.50.02:251][458]LogPlayLevel: Display: Destroying online subsystem :Context_10
+[2026.01.26-13.51.34:811][ 30]LogD3D11RHI: Display: Temp texture streaming buffer not large enough, needed 16777216 bytes
+[2026.01.26-13.51.54:072][143]LogSlate: Window 'Add Content to the Project' being destroyed
+[2026.01.26-13.52.17:502][289]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.01.26-13.52.17:516][289]LogContentBundle: [Container: FirstPersonMap] Generating Streaming for 0 Content Bundles.
+[2026.01.26-13.52.17:519][289]LogWorldPartition: Display: GenerateStreaming started...
+[2026.01.26-13.52.17:519][289]LogWorldPartition: Display: GetPartitionedActors started...
+[2026.01.26-13.52.17:519][289]LogWorldPartition: Display: GetPartitionedActors took 14 us (total: 2 ms)
+[2026.01.26-13.52.17:519][289]LogWorldPartition: Display: GenerateStreaming took 674 us (total: 25 ms)
+[2026.01.26-13.52.17:521][289]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.01.26-13.52.17:521][289]PIE: New page: PIE session: FirstPersonMap (26 Jan 2026, 15:52:17)
+[2026.01.26-13.52.17:521][289]LogPlayLevel: Creating play world package: /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.01.26-13.52.17:542][289]LogPlayLevel: PIE: StaticDuplicateObject took: (0.021189s)
+[2026.01.26-13.52.17:542][289]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Maps/FirstPersonMap.FirstPersonMap to /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap (0.021279s)
+[2026.01.26-13.52.17:542][289]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.01.26-13.52.17:542][289]LogAIModule: Creating AISystem for world FirstPersonMap
+[2026.01.26-13.52.17:543][289]LogWorldPartition: ULevel::OnLevelLoaded(FirstPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, bIsValidLevelInstance=0, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=0)
+[2026.01.26-13.52.17:543][289]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.01.26-13.52.17:543][289]LogWorldPartition: UWorldPartition::Initialize(Asset=FirstPersonMap, IsEditor=0, bPIEWorldTravel=0 IsGame=0, IsCooking=0)
+[2026.01.26-13.52.17:548][289]LogContentBundle: [Container: FirstPersonMap] Creating new contrainer.
+[2026.01.26-13.52.17:548][289]LogWorldPartition: Display: WorldPartition initialize took 4 ms (total: 9.51 sec)
+[2026.01.26-13.52.17:548][289]LogPlayLevel: PIE: World Init took: (0.006169s)
+[2026.01.26-13.52.17:628][289]LogUObjectHash: Compacting FUObjectHashTables data took   2.85ms
+[2026.01.26-13.52.17:636][289]ConvaiSubsystemLog: gRPC Creating Channel...
+[2026.01.26-13.52.17:644][289]ConvaiSubsystemLog: Start Run
+[2026.01.26-13.52.17:644][289]ConvaiSubsystemLog: UConvaiSubsystem Started
+[2026.01.26-13.52.17:644][289]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2026.01.26-13.52.17:644][289]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.01.26-13.52.17:644][289]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.01.26-13.52.17:644][289]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.01.26-13.52.17:644][289]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.01.26-13.52.17:644][289]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.01.26-13.52.17:644][289]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2026.01.26-13.52.17:644][289]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.01.26-13.52.17:645][289]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.01.26-13.52.17:646][289]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.01.26-13.52.17:646][289]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.01.26-13.52.17:646][289]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.01.26-13.52.17:650][289]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.01.26-13.52.17:719][289]LogAudioMixer: Display: Using Audio Hardware Device Speakers (2- Realtek(R) Audio)
+[2026.01.26-13.52.17:723][289]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.01.26-13.52.17:723][289]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.01.26-13.52.17:723][289]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.01.26-13.52.17:730][289]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=4
+[2026.01.26-13.52.17:730][289]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=4
+[2026.01.26-13.52.17:734][289]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=4
+[2026.01.26-13.52.17:734][289]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=4
+[2026.01.26-13.52.17:734][289]LogInit: FAudioDevice initialized.
+[2026.01.26-13.52.17:734][289]LogAudio: Display: Audio Device (ID: 4) registered with world 'FirstPersonMap'.
+[2026.01.26-13.52.17:738][289]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.01.26-13.52.17:792][289]LogWorld: Bringing World /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap up for play (max tick rate 60) at 2026.01.26-14.52.17
+[2026.01.26-13.52.17:793][289]LogBlueprintUserMessages: [BP_Jesse_C_UAID_7CD30A82346704B902_1365696559] No Lip Sync component found - To enable lipsync please add the FaceSync component to your character.
+[2026.01.26-13.52.17:793][289]LogWorld: Bringing up level for play took: 0.054848
+[2026.01.26-13.52.17:797][289]LogOnline: OSS: Created online subsystem instance for: :Context_11
+[2026.01.26-13.52.17:798][289]LogVoiceEncode: Display: EncoderVersion: libopus unknown
+[2026.01.26-13.52.17:798][289]LogOnlineVoice: OSS: StopLocalVoiceProcessing(0) returned 0xFFFFFFFF
+[2026.01.26-13.52.17:798][289]LogOnlineVoice: OSS: Stopping networked voice for user: 0
+[2026.01.26-13.52.17:831][289]ConvaiPlayerLog: UConvaiPlayerComponent: Found submix "AudioInput"
+[2026.01.26-13.52.17:836][289]LogWorldPartition: New Streaming Source: PlayerController_0 -> Position: X=900.000 Y=850.000 Z=98.338
+[2026.01.26-13.52.17:839][289]Cmd: voice.MicNoiseGateThreshold  0.01
+[2026.01.26-13.52.17:840][289]voice.MicNoiseGateThreshold = "0.01"
+[2026.01.26-13.52.17:840][289]Cmd: voice.SilenceDetectionThreshold 0.001
+[2026.01.26-13.52.17:840][289]voice.SilenceDetectionThreshold = "0.001"
+[2026.01.26-13.52.17:840][289]PIE: Server logged in
+[2026.01.26-13.52.17:841][289]PIE: Play in editor total start time 0,325 seconds.
+[2026.01.26-13.52.18:053][290]LogBlueprintUserMessages: [MicSettings_WB_C_0] Device Set Succesfully
+[2026.01.26-13.53.04:654][628]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.26-13.53.04:654][628]LogWorld: BeginTearingDown for /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.01.26-13.53.04:654][628]ConvaiSubsystemLog: UConvaiSubsystem Stopped
+[2026.01.26-13.53.04:654][628]ConvaiSubsystemLog: End Run
+[2026.01.26-13.53.04:654][628]LogWorld: UWorld::CleanupWorld for FirstPersonMap, bSessionEnded=true, bCleanupResources=true
+[2026.01.26-13.53.04:655][628]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.26-13.53.04:656][628]LogContentBundle: [Container: FirstPersonMap] Deleting container.
+[2026.01.26-13.53.04:839][628]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.01.26-13.53.04:856][628]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.26-13.53.04:927][628]ConvaiChatbotComponentLog: Cleanup
+[2026.01.26-13.53.04:929][628]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.01.26-13.53.04:929][628]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2026.01.26-13.53.04:931][628]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2026.01.26-13.53.04:937][628]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.26-13.53.04:942][628]LogUObjectHash: Compacting FUObjectHashTables data took   2.75ms
+[2026.01.26-13.53.05:017][629]LogPlayLevel: Display: Destroying online subsystem :Context_11
+[2026.01.26-13.53.17:367][720]Cmd: CAMERA ALIGN ACTIVEVIEWPORTONLY
+[2026.01.26-13.53.40:472][848]LogD3D11RHI: Display: Temp texture streaming buffer not large enough, needed 16777216 bytes
+[2026.01.26-13.54.32:139][180]LogViewport: Scene viewport resized to 760x445, mode Windowed.
+[2026.01.26-13.54.32:180][180]LogSlate: Took 0.021315 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2026.01.26-13.54.32:299][180]LogViewport: Scene viewport resized to 760x445, mode Windowed.
+[2026.01.26-13.54.32:329][180]LogViewport: Scene viewport resized to 760x445, mode Windowed.
+[2026.01.26-13.54.32:361][180]LogViewport: Scene viewport resized to 760x445, mode Windowed.
+[2026.01.26-13.54.37:397][241]LogShaderCompilers: Display: ================================================
+[2026.01.26-13.54.37:397][241]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.01.26-13.54.37:397][241]LogShaderCompilers: Display: Total job queries 358, among them cache hits 74 (20.67%)
+[2026.01.26-13.54.37:397][241]LogShaderCompilers: Display: Tracking 275 distinct input hashes that result in 227 distinct outputs (82.55%)
+[2026.01.26-13.54.37:398][241]LogShaderCompilers: Display: RAM used: 0.80 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.10%
+[2026.01.26-13.54.37:398][241]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.01.26-13.54.37:398][241]LogShaderCompilers: Display: Shaders Compiled: 2
+[2026.01.26-13.54.37:398][241]LogShaderCompilers: Display: Jobs assigned 10, completed 2 (20.00%)
+[2026.01.26-13.54.37:398][241]LogShaderCompilers: Display: Average time worker was idle: 0.00 s
+[2026.01.26-13.54.37:398][241]LogShaderCompilers: Display: Time job spent in pending queue: average 0.98 s, longest 4.62 s
+[2026.01.26-13.54.37:399][241]LogShaderCompilers: Display: Job execution time: average 4.78 s, max 4.97 s
+[2026.01.26-13.54.37:399][241]LogShaderCompilers: Display: Job life time (pending + execution): average 4.84 s, max 5.06
+[2026.01.26-13.54.37:399][241]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 5.08 s
+[2026.01.26-13.54.37:399][241]LogShaderCompilers: Display: Jobs were issued in 10 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.01.26-13.54.37:399][241]LogShaderCompilers: Display: Average processing rate: 0.39 jobs/sec
+[2026.01.26-13.54.37:399][241]LogShaderCompilers: Display: Total thread time: 2.36 s
+[2026.01.26-13.54.37:399][241]LogShaderCompilers: Display: Total thread preprocess time: 0.47 s
+[2026.01.26-13.54.37:399][241]LogShaderCompilers: Display: Percentage time preprocessing: 20.01%
+[2026.01.26-13.54.37:399][241]LogShaderCompilers: Display: Effective parallelization: 0.46 (times faster than compiling all shaders on one thread). Compare with number of workers: 8
+[2026.01.26-13.54.37:399][241]LogShaderCompilers: Display: Top 1 most expensive shader types by average time:
+[2026.01.26-13.54.37:399][241]LogShaderCompilers: Display:                                                  FHitProxyPS (compiled    2 times, average 1.18 sec, max 1.18 sec, min 1.18 sec)
+[2026.01.26-13.54.37:399][241]LogShaderCompilers: Display: Top 1 shader types by total compile time:
+[2026.01.26-13.54.37:399][241]LogShaderCompilers: Display:                                                  FHitProxyPS - 100.00% of total time (compiled    2 times, average 1.18 sec, max 1.18 sec, min 1.18 sec)
+[2026.01.26-13.54.37:399][241]LogShaderCompilers: Display: ================================================
+[2026.01.26-13.54.56:437][441]LogViewport: Scene viewport resized to 1526x894, mode Windowed.
+[2026.01.26-13.54.56:949][465]LogD3D11RHI: Display: Temp texture streaming buffer not large enough, needed 16777216 bytes
+[2026.01.26-13.54.57:222][482]LogD3D11RHI: Display: Temp texture streaming buffer not large enough, needed 16777216 bytes
+[2026.01.26-13.55.47:325][377]LogNavigationPoint: PostEditMove Clear paths rebuilt
+[2026.01.26-13.55.51:910][600]LogNavigationPoint: PostEditMove Clear paths rebuilt
+[2026.01.26-13.55.54:490][749]LogViewport: Scene viewport resized to 1141x668, mode Windowed.
+[2026.01.26-13.55.54:553][750]LogViewport: Scene viewport resized to 854x500, mode Windowed.
+[2026.01.26-13.55.54:592][751]LogViewport: Scene viewport resized to 777x454, mode Windowed.
+[2026.01.26-13.55.54:629][752]LogViewport: Scene viewport resized to 761x445, mode Windowed.
+[2026.01.26-13.55.54:665][753]LogViewport: Scene viewport resized to 760x445, mode Windowed.
+[2026.01.26-13.55.57:148][784]LogViewport: Scene viewport resized to 1526x894, mode Windowed.
+[2026.01.26-13.55.58:636][796]LogD3D11RHI: Display: Temp texture streaming buffer not large enough, needed 16777216 bytes
+[2026.01.26-13.55.59:844][803]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.01.26-13.55.59:859][803]LogContentBundle: [Container: FirstPersonMap] Generating Streaming for 0 Content Bundles.
+[2026.01.26-13.55.59:864][803]LogWorldPartition: Display: GenerateStreaming started...
+[2026.01.26-13.55.59:864][803]LogWorldPartition: Display: GetPartitionedActors started...
+[2026.01.26-13.55.59:864][803]LogWorldPartition: Display: GetPartitionedActors took 10 us (total: 2 ms)
+[2026.01.26-13.55.59:864][803]LogWorldPartition: Display: GenerateStreaming took 480 us (total: 26 ms)
+[2026.01.26-13.55.59:865][803]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.01.26-13.55.59:865][803]PIE: New page: PIE session: FirstPersonMap (26 Jan 2026, 15:55:59)
+[2026.01.26-13.55.59:866][803]LogPlayLevel: Creating play world package: /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.01.26-13.55.59:898][803]LogPlayLevel: PIE: StaticDuplicateObject took: (0.031912s)
+[2026.01.26-13.55.59:898][803]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Maps/FirstPersonMap.FirstPersonMap to /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap (0.031984s)
+[2026.01.26-13.55.59:898][803]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.01.26-13.55.59:900][803]LogAIModule: Creating AISystem for world FirstPersonMap
+[2026.01.26-13.55.59:901][803]LogWorldPartition: ULevel::OnLevelLoaded(FirstPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, bIsValidLevelInstance=0, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=0)
+[2026.01.26-13.55.59:901][803]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.01.26-13.55.59:901][803]LogWorldPartition: UWorldPartition::Initialize(Asset=FirstPersonMap, IsEditor=0, bPIEWorldTravel=0 IsGame=0, IsCooking=0)
+[2026.01.26-13.55.59:911][803]LogContentBundle: [Container: FirstPersonMap] Creating new contrainer.
+[2026.01.26-13.55.59:911][803]LogWorldPartition: Display: WorldPartition initialize took 10 ms (total: 9.52 sec)
+[2026.01.26-13.55.59:911][803]LogPlayLevel: PIE: World Init took: (0.013840s)
+[2026.01.26-13.56.00:002][803]LogUObjectHash: Compacting FUObjectHashTables data took   4.73ms
+[2026.01.26-13.56.00:015][803]ConvaiSubsystemLog: gRPC Creating Channel...
+[2026.01.26-13.56.00:028][803]ConvaiSubsystemLog: Start Run
+[2026.01.26-13.56.00:029][803]ConvaiSubsystemLog: UConvaiSubsystem Started
+[2026.01.26-13.56.00:029][803]LogAudio: Display: Creating Audio Device:                 Id: 5, Scope: Unique, Realtime: True
+[2026.01.26-13.56.00:029][803]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.01.26-13.56.00:029][803]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.01.26-13.56.00:029][803]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.01.26-13.56.00:029][803]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.01.26-13.56.00:029][803]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.01.26-13.56.00:030][803]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2026.01.26-13.56.00:030][803]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.01.26-13.56.00:030][803]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.01.26-13.56.00:030][803]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.01.26-13.56.00:030][803]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.01.26-13.56.00:030][803]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.01.26-13.56.00:034][803]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.01.26-13.56.00:117][803]LogAudioMixer: Display: Using Audio Hardware Device Speakers (2- Realtek(R) Audio)
+[2026.01.26-13.56.00:117][803]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.01.26-13.56.00:118][803]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.01.26-13.56.00:118][803]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.01.26-13.56.00:125][803]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=5
+[2026.01.26-13.56.00:125][803]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=5
+[2026.01.26-13.56.00:127][803]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=5
+[2026.01.26-13.56.00:127][803]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=5
+[2026.01.26-13.56.00:127][803]LogInit: FAudioDevice initialized.
+[2026.01.26-13.56.00:127][803]LogAudio: Display: Audio Device (ID: 5) registered with world 'FirstPersonMap'.
+[2026.01.26-13.56.00:130][803]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.01.26-13.56.00:192][803]LogWorld: Bringing World /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap up for play (max tick rate 60) at 2026.01.26-14.56.00
+[2026.01.26-13.56.00:193][803]LogBlueprintUserMessages: [BP_Jesse_C_UAID_7CD30A82346704B902_1365696559] No Lip Sync component found - To enable lipsync please add the FaceSync component to your character.
+[2026.01.26-13.56.00:194][803]LogWorld: Bringing up level for play took: 0.062779
+[2026.01.26-13.56.00:197][803]LogOnline: OSS: Created online subsystem instance for: :Context_12
+[2026.01.26-13.56.00:197][803]LogVoiceEncode: Display: EncoderVersion: libopus unknown
+[2026.01.26-13.56.00:199][803]LogOnlineVoice: OSS: StopLocalVoiceProcessing(0) returned 0xFFFFFFFF
+[2026.01.26-13.56.00:199][803]LogOnlineVoice: OSS: Stopping networked voice for user: 0
+[2026.01.26-13.56.00:223][803]ConvaiPlayerLog: UConvaiPlayerComponent: Found submix "AudioInput"
+[2026.01.26-13.56.00:227][803]LogWorldPartition: New Streaming Source: PlayerController_0 -> Position: X=1310.000 Y=2240.000 Z=98.338
+[2026.01.26-13.56.00:228][803]Cmd: voice.MicNoiseGateThreshold  0.01
+[2026.01.26-13.56.00:228][803]voice.MicNoiseGateThreshold = "0.01"
+[2026.01.26-13.56.00:228][803]Cmd: voice.SilenceDetectionThreshold 0.001
+[2026.01.26-13.56.00:228][803]voice.SilenceDetectionThreshold = "0.001"
+[2026.01.26-13.56.00:228][803]PIE: Server logged in
+[2026.01.26-13.56.00:229][803]PIE: Play in editor total start time 0,37 seconds.
+[2026.01.26-13.56.00:468][804]LogBlueprintUserMessages: [MicSettings_WB_C_0] Device Set Succesfully
+[2026.01.26-13.56.04:354][830]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.26-13.56.04:354][830]LogWorld: BeginTearingDown for /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.01.26-13.56.04:354][830]ConvaiSubsystemLog: UConvaiSubsystem Stopped
+[2026.01.26-13.56.04:354][830]ConvaiSubsystemLog: End Run
+[2026.01.26-13.56.04:354][830]LogWorld: UWorld::CleanupWorld for FirstPersonMap, bSessionEnded=true, bCleanupResources=true
+[2026.01.26-13.56.04:356][830]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.26-13.56.04:356][830]LogContentBundle: [Container: FirstPersonMap] Deleting container.
+[2026.01.26-13.56.04:591][830]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.01.26-13.56.04:608][830]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.26-13.56.04:694][830]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.26-13.56.04:695][830]ConvaiChatbotComponentLog: Cleanup
+[2026.01.26-13.56.04:696][830]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5
+[2026.01.26-13.56.04:699][830]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5
+[2026.01.26-13.56.04:718][830]LogUObjectHash: Compacting FUObjectHashTables data took   5.96ms
+[2026.01.26-13.56.04:779][831]LogPlayLevel: Display: Destroying online subsystem :Context_12
+[2026.01.26-13.56.07:153][847]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.01.26-13.56.07:511][847]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/Z7/W1SXRCM1KAKBJOIZDLHZ47
+[2026.01.26-13.56.07:513][847]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/W1SXRCM1KAKBJOIZDLHZ47733E39084ED605B31DE8749DCDEFF49D.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/Z7/W1SXRCM1KAKBJOIZDLHZ47.uasset'
+[2026.01.26-13.56.07:548][847]LogFileHelpers: InternalPromptForCheckoutAndSave took 395 ms (total: 1.36 sec)
+[2026.01.26-13.56.07:566][847]AssetCheck: New page: Asset Save: PlayerStart_0
+[2026.01.26-13.56.07:569][847]LogContentValidation: Display: Validating /Script/Engine.PlayerStart /Game/FirstPerson/Maps/FirstPersonMap.FirstPersonMap:PersistentLevel.PlayerStart_0
+[2026.01.26-13.56.36:428][128]LogSlate: Window 'Add Content to the Project' being destroyed
+[2026.01.26-13.56.47:295][384]LogEditorClassViewer: Warning: Class /Script/InteractiveToolsFramework.GizmoActor has parent /Script/InteractiveToolsFramework.InternalToolFrameworkActor, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.01.26-13.56.47:295][384]LogEditorClassViewer: Warning: Class /Script/ModelingComponents.PreviewGeometryActor has parent /Script/InteractiveToolsFramework.InternalToolFrameworkActor, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.01.26-13.56.47:295][384]LogEditorClassViewer: Warning: Class /Script/ModelingComponents.PreviewMeshActor has parent /Script/InteractiveToolsFramework.InternalToolFrameworkActor, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.01.26-13.59.28:031][624]LogD3D11RHI: Display: Temp texture streaming buffer not large enough, needed 16777216 bytes
+[2026.01.26-14.00.11:534][812]LogD3D11RHI: Display: Temp texture streaming buffer not large enough, needed 16777216 bytes
