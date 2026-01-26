@@ -1,0 +1,1518 @@
+﻿Log file open, 01/26/26 11:15:07
+LogWindows: Failed to load 'aqProf.dll' (GetLastError=0)
+LogWindows: File 'aqProf.dll' does not exist
+LogProfilingDebugging: Loading WinPixEventRuntime.dll for PIX profiling (from ../../../Engine/Binaries/ThirdParty/Windows/WinPixEventRuntime/x64).
+LogWindows: Failed to load 'VtuneApi.dll' (GetLastError=0)
+LogWindows: File 'VtuneApi.dll' does not exist
+LogWindows: Failed to load 'VtuneApi32e.dll' (GetLastError=0)
+LogWindows: File 'VtuneApi32e.dll' does not exist
+LogWindows: Started CrashReportClient (pid=33392)
+LogWindows: Custom abort handler registered for crash reporting.
+LogInit: Display: Running engine for game: AI_Avatar
+LogCore: UnrealTraceServer: Trace store launch successful
+LogCore: Initializing trace...
+LogCore: Display: Requested channels: 'cpu,gpu,frame,log,bookmark'
+LogCore: Finished trace initialization.
+LogCsvProfiler: Display: Metadata set : platform="Windows"
+LogCsvProfiler: Display: Metadata set : config="Development"
+LogCsvProfiler: Display: Metadata set : buildversion="++UE5+Release-5.1-CL-23901901"
+LogCsvProfiler: Display: Metadata set : engineversion="5.1.1-23901901+++UE5+Release-5.1"
+LogCsvProfiler: Display: Metadata set : commandline="" ../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/AI_Avatar.uproject -AUTH_LOGIN=unused -AUTH_PASSWORD=8ebc3860d4a84a86988621241af15e68 -AUTH_TYPE=exchangecode -epicapp=UE_5.1 -epicenv=Prod -EpicPortal -epicusername=JudePlayGame -epicuserid=4e50026a7ee343e2ad02373c1977fdfe -epiclocale=en -epicsandboxid=ue""
+LogCsvProfiler: Display: Metadata set : os="Windows 11 (25H2) [10.0.26200.7623] "
+LogCsvProfiler: Display: Metadata set : cpu="GenuineIntel|Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz"
+LogCsvProfiler: Display: Metadata set : pgoenabled="0"
+LogCsvProfiler: Display: Metadata set : loginid="090df4b24e030e97e3bb05bdab1bf4b1"
+LogCsvProfiler: Display: Metadata set : asan="0"
+LogCsvProfiler: Display: Metadata set : llm="0"
+LogStats: Stats thread started at 0.401966
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: +1:00, Platform Override: ''
+LogInit: Session CrashGUID >====================================================
+         Session CrashGUID >   UECC-Windows-B8410A904BF8D5EE6235A79BC9B3D44D
+         Session CrashGUID >====================================================
+LogConfig: Display: Loading HoloLens ini files took 0.05 seconds
+LogConfig: Display: Loading Android ini files took 0.05 seconds
+LogConfig: Display: Loading Mac ini files took 0.05 seconds
+LogConfig: Display: Loading IOS ini files took 0.06 seconds
+LogConfig: Display: Loading Unix ini files took 0.07 seconds
+LogConfig: Display: Loading TVOS ini files took 0.07 seconds
+LogConfig: Display: Loading LinuxArm64 ini files took 0.09 seconds
+LogConfig: Display: Loading Linux ini files took 0.09 seconds
+LogConfig: Display: Loading VulkanPC ini files took 0.03 seconds
+LogConfig: Display: Loading Windows ini files took 0.04 seconds
+LogPluginManager: Mounting Engine plugin Bridge
+LogPluginManager: Mounting Engine plugin EnhancedInput
+LogPluginManager: Mounting Engine plugin FastBuildController
+LogPluginManager: Mounting Engine plugin MeshPainting
+LogPluginManager: Mounting Engine plugin TraceUtilities
+LogPluginManager: Mounting Engine plugin XGEController
+LogPluginManager: Mounting Engine plugin AnimationModifierLibrary
+LogPluginManager: Mounting Engine plugin BlendSpaceMotionAnalysis
+LogPluginManager: Mounting Engine plugin ControlRig
+LogPluginManager: Mounting Engine plugin ControlRigSpline
+LogPluginManager: Mounting Engine plugin IKRig
+LogPluginManager: Mounting Engine plugin DatasmithContent
+LogPluginManager: Mounting Engine plugin GLTFExporter
+LogPluginManager: Mounting Engine plugin VariantManager
+LogPluginManager: Mounting Engine plugin ConvAI
+LogPluginManager: Mounting Engine plugin OnlineBase
+LogPluginManager: Mounting Engine plugin VariantManagerContent
+LogPluginManager: Mounting Engine plugin OnlineServices
+LogPluginManager: Mounting Engine plugin OnlineSubsystem
+LogPluginManager: Mounting Engine plugin OnlineSubsystemNull
+LogPluginManager: Mounting Engine plugin OnlineSubsystemUtils
+LogPluginManager: Mounting Engine plugin EnvironmentQueryEditor
+LogPluginManager: Mounting Engine plugin AISupport
+LogPluginManager: Mounting Engine plugin AlembicImporter
+LogPluginManager: Mounting Engine plugin ActorLayerUtilities
+LogPluginManager: Mounting Engine plugin AndroidPermission
+LogPluginManager: Mounting Engine plugin AndroidFileServer
+LogPluginManager: Mounting Engine plugin AndroidDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin AppleImageUtils
+LogPluginManager: Mounting Engine plugin ArchVisCharacter
+LogPluginManager: Mounting Engine plugin AssetTags
+LogPluginManager: Mounting Engine plugin AudioCapture
+LogPluginManager: Mounting Engine plugin AndroidMoviePlayer
+LogPluginManager: Mounting Engine plugin AudioSynesthesia
+LogPluginManager: Mounting Engine plugin AudioWidgets
+LogPluginManager: Mounting Engine plugin ChunkDownloader
+LogPluginManager: Mounting Engine plugin CableComponent
+LogPluginManager: Mounting Engine plugin CustomMeshComponent
+LogPluginManager: Mounting Engine plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin AppleMoviePlayer
+LogPluginManager: Mounting Engine plugin GeometryCache
+LogPluginManager: Mounting Engine plugin GeometryProcessing
+LogPluginManager: Mounting Engine plugin GooglePAD
+LogPluginManager: Mounting Engine plugin InputDebugging
+LogPluginManager: Mounting Engine plugin GoogleCloudMessaging
+LogPluginManager: Mounting Engine plugin LocationServicesBPLibrary
+LogPluginManager: Mounting Engine plugin IOSDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin MeshModelingToolset
+LogPluginManager: Mounting Engine plugin LinuxDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin Metasound
+LogPluginManager: Mounting Engine plugin MobilePatchingUtils
+LogPluginManager: Mounting Engine plugin ProceduralMeshComponent
+LogPluginManager: Mounting Engine plugin PropertyAccessEditor
+LogPluginManager: Mounting Engine plugin ResonanceAudio
+LogPluginManager: Mounting Engine plugin SignificanceManager
+LogPluginManager: Mounting Engine plugin SoundFields
+LogPluginManager: Mounting Engine plugin Synthesis
+LogPluginManager: Mounting Engine plugin WaveTable
+LogPluginManager: Mounting Engine plugin WebMMoviePlayer
+LogPluginManager: Mounting Engine plugin WindowsDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin WindowsMoviePlayer
+LogPluginManager: Mounting Engine plugin TcpMessaging
+LogPluginManager: Mounting Engine plugin UdpMessaging
+LogPluginManager: Mounting Engine plugin ActorSequence
+LogPluginManager: Mounting Engine plugin OodleNetwork
+LogPluginManager: Mounting Engine plugin LevelSequenceEditor
+LogPluginManager: Mounting Engine plugin InterchangeEditor
+LogPluginManager: Mounting Engine plugin TemplateSequence
+LogPluginManager: Mounting Engine plugin Interchange
+LogPluginManager: Found config from plugin[Interchange] Game
+LogPluginManager: Mounting Engine plugin AnimationSharing
+LogPluginManager: Mounting Engine plugin SequencerScripting
+LogPluginManager: Mounting Engine plugin CLionSourceCodeAccess
+LogPluginManager: Mounting Engine plugin DumpGPUServices
+LogPluginManager: Mounting Engine plugin GitSourceControl
+LogPluginManager: Mounting Engine plugin PixWinPlugin
+LogPluginManager: Mounting Engine plugin PerforceSourceControl
+LogPluginManager: Mounting Engine plugin PlasticSourceControl
+LogPluginManager: Mounting Engine plugin PropertyAccessNode
+LogPluginManager: Mounting Engine plugin CodeLiteSourceCodeAccess
+LogPluginManager: Mounting Engine plugin RiderSourceCodeAccess
+LogPluginManager: Mounting Engine plugin PluginUtils
+LogPluginManager: Mounting Engine plugin SubversionSourceControl
+LogPluginManager: Mounting Engine plugin NullSourceCodeAccess
+LogPluginManager: Mounting Engine plugin TextureFormatOodle
+LogPluginManager: Mounting Engine plugin KDevelopSourceCodeAccess
+LogPluginManager: Mounting Engine plugin TraceDataFilters
+LogPluginManager: Mounting Engine plugin UObjectPlugin
+LogPluginManager: Mounting Engine plugin VisualStudioCodeSourceCodeAccess
+LogPluginManager: Mounting Engine plugin VisualStudioSourceCodeAccess
+LogPluginManager: Mounting Engine plugin Niagara
+LogPluginManager: Mounting Engine plugin AndroidMedia
+LogPluginManager: Mounting Engine plugin XCodeSourceCodeAccess
+LogPluginManager: Mounting Engine plugin AvfMedia
+LogPluginManager: Mounting Engine plugin ImgMedia
+LogPluginManager: Mounting Engine plugin MediaCompositing
+LogPluginManager: Mounting Engine plugin MediaPlate
+LogPluginManager: Mounting Engine plugin MediaPlayerEditor
+LogPluginManager: Mounting Engine plugin WmfMedia
+LogPluginManager: Mounting Engine plugin WebMMedia
+LogPluginManager: Mounting Engine plugin LauncherChunkInstaller
+LogPluginManager: Mounting Engine plugin GameplayCameras
+LogPluginManager: Mounting Engine plugin CameraShakePreviewer
+LogPluginManager: Mounting Engine plugin BackChannel
+LogPluginManager: Mounting Engine plugin ChaosCaching
+LogPluginManager: Mounting Engine plugin AutomationUtils
+LogPluginManager: Mounting Engine plugin ChaosCloth
+LogPluginManager: Mounting Engine plugin ChaosClothEditor
+LogPluginManager: Mounting Engine plugin ChaosSolverPlugin
+LogPluginManager: Mounting Engine plugin ChaosEditor
+LogPluginManager: Mounting Engine plugin ChaosNiagara
+LogPluginManager: Mounting Engine plugin ChaosUserDataPT
+LogPluginManager: Mounting Engine plugin CharacterAI
+LogPluginManager: Mounting Engine plugin Dataflow
+LogPluginManager: Mounting Engine plugin FullBodyIK
+LogPluginManager: Mounting Engine plugin GeometryFlow
+LogPluginManager: Mounting Engine plugin GeometryCollectionPlugin
+LogPluginManager: Mounting Engine plugin Iris
+LogPluginManager: Mounting Engine plugin MeshLODToolset
+LogPluginManager: Mounting Engine plugin MeshModelingToolsetExp
+LogPluginManager: Mounting Engine plugin OpenImageDenoise
+LogPluginManager: Mounting Engine plugin PlatformCrypto
+LogPluginManager: Mounting Engine plugin ProxyLODPlugin
+LogPluginManager: Mounting Engine plugin PythonScriptPlugin
+LogPluginManager: Mounting Engine plugin PlanarCut
+LogPluginManager: Mounting Engine plugin SkeletalReduction
+LogPluginManager: Mounting Engine plugin UVEditor
+LogPluginManager: Mounting Engine plugin InterchangeTests
+LogPluginManager: Mounting Engine plugin Paper2D
+LogPluginManager: Mounting Engine plugin AssetManagerEditor
+LogPluginManager: Mounting Engine plugin CryptoKeys
+LogPluginManager: Mounting Engine plugin BlueprintHeaderView
+LogPluginManager: Mounting Engine plugin DataValidation
+LogPluginManager: Mounting Engine plugin CurveEditorTools
+LogPluginManager: Mounting Engine plugin FacialAnimation
+LogPluginManager: Mounting Engine plugin GeometryMode
+LogPluginManager: Mounting Engine plugin EditorDebugTools
+LogPluginManager: Mounting Engine plugin GLTFImporter
+LogPluginManager: Mounting Engine plugin GameplayTagsEditor
+LogPluginManager: Mounting Engine plugin EditorScriptingUtilities
+LogPluginManager: Mounting Engine plugin MobileLauncherProfileWizard
+LogPluginManager: Mounting Engine plugin MaterialAnalyzer
+LogPluginManager: Mounting Engine plugin MacGraphicsSwitching
+LogPluginManager: Mounting Engine plugin ModelingToolsEditorMode
+LogPluginManager: Mounting Engine plugin PluginBrowser
+LogPluginManager: Mounting Engine plugin SequencerAnimTools
+LogPluginManager: Mounting Engine plugin SpeedTreeImporter
+LogPluginManager: Mounting Engine plugin WorldPartitionHLODUtilities
+LogPluginManager: Mounting Engine plugin StylusInput
+LogPluginManager: Mounting Engine plugin Takes
+LogPluginManager: Mounting Engine plugin OnlineSubsystemIOS
+LogPluginManager: Mounting Engine plugin ObjectMixer
+LogPluginManager: Mounting Engine plugin LightMixer
+LogPluginManager: Mounting Engine plugin ContentBrowserClassDataSource
+LogPluginManager: Mounting Engine plugin ContentBrowserAssetDataSource
+LogPluginManager: Mounting Engine plugin ContentBrowserFileDataSource
+LogPluginManager: Mounting Engine plugin OnlineSubsystemGooglePlay
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Bridge/Content/' mounted to '/Bridge/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Animation/ControlRig/Content/' mounted to '/ControlRig/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Animation/ControlRigSpline/Content/' mounted to '/ControlRigSpline/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Animation/IKRig/Content/' mounted to '/IKRig/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Enterprise/DatasmithContent/Content/' mounted to '/DatasmithContent/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Enterprise/GLTFExporter/Content/' mounted to '/GLTFExporter/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Marketplace/Convai/Content/' mounted to '/ConvAI/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/AudioSynesthesia/Content/' mounted to '/AudioSynesthesia/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/AudioWidgets/Content/' mounted to '/AudioWidgets/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/GeometryProcessing/Content/' mounted to '/GeometryProcessing/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/MeshModelingToolset/Content/' mounted to '/MeshModelingToolset/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/Metasound/Content/' mounted to '/Metasound/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/ResonanceAudio/Content/' mounted to '/ResonanceAudio/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/Synthesis/Content/' mounted to '/Synthesis/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/WaveTable/Content/' mounted to '/WaveTable/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Interchange/Runtime/Content/' mounted to '/Interchange/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Developer/AnimationSharing/Content/' mounted to '/AnimationSharing/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/MovieScene/SequencerScripting/Content/' mounted to '/SequencerScripting/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/FX/Niagara/Content/' mounted to '/Niagara/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Media/MediaCompositing/Content/' mounted to '/MediaCompositing/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Media/MediaPlate/Content/' mounted to '/MediaPlate/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/ChaosCaching/Content/' mounted to '/ChaosCaching/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/ChaosClothEditor/Content/' mounted to '/ChaosClothEditor/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/ChaosSolverPlugin/Content/' mounted to '/ChaosSolverPlugin/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/ChaosNiagara/Content/' mounted to '/ChaosNiagara/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/Dataflow/Content/' mounted to '/Dataflow/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/FullBodyIK/Content/' mounted to '/FullBodyIK/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/GeometryFlow/Content/' mounted to '/GeometryFlow/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/GeometryCollectionPlugin/Content/' mounted to '/GeometryCollectionPlugin/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/MeshLODToolset/Content/' mounted to '/MeshLODToolset/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/MeshModelingToolsetExp/Content/' mounted to '/MeshModelingToolsetExp/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/PythonScriptPlugin/Content/' mounted to '/PythonScriptPlugin/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/UVEditor/Content/' mounted to '/UVEditor/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/2D/Paper2D/Content/' mounted to '/Paper2D/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Editor/BlueprintHeaderView/Content/' mounted to '/BlueprintHeaderView/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Editor/GeometryMode/Content/' mounted to '/GeometryMode/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Editor/GLTFImporter/Content/' mounted to '/GLTFImporter/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Editor/ModelingToolsEditorMode/Content/' mounted to '/ModelingToolsEditorMode/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Editor/SpeedTreeImporter/Content/' mounted to '/SpeedTreeImporter/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/VirtualProduction/Takes/Content/' mounted to '/Takes/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Editor/ObjectMixer/ObjectMixer/Content/' mounted to '/ObjectMixer/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Editor/ObjectMixer/LightMixer/Content/' mounted to '/LightMixer/'
+SourceControl: Source control is disabled
+SourceControl: Source control is disabled
+LogInit: Using libcurl 7.83.1
+LogInit:  - built for Windows
+LogInit:  - supports SSL with OpenSSL/1.1.1n
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.12
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: Created online subsystem instance for: NULL
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+PixWinPlugin: PIX capture plugin failed to initialize! Check that the process is launched from PIX.
+LogInit: Build: ++UE5+Release-5.1-CL-23901901
+LogInit: Engine Version: 5.1.1-23901901+++UE5+Release-5.1
+LogInit: Compatible Engine Version: 5.1.0-23058290+++UE5+Release-5.1
+LogInit: Net CL: 23058290
+LogInit: OS: Windows 11 (25H2) [10.0.26200.7623] (), CPU: Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz, GPU: Intel(R) UHD Graphics 630
+LogInit: Compiled (64-bit): Jan 30 2023 05:19:00
+LogInit: Compiled with Visual C++: 19.29.30147.00
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE5+Release-5.1
+LogInit: Command Line:  -AUTH_LOGIN=unused -AUTH_PASSWORD=8ebc3860d4a84a86988621241af15e68 -AUTH_TYPE=exchangecode -epicapp=UE_5.1 -epicenv=Prod -EpicPortal -epicusername=JudePlayGame -epicuserid=4e50026a7ee343e2ad02373c1977fdfe -epiclocale=en -epicsandboxid=ue
+LogInit: Base Directory: C:/Program Files/Epic Games/UE_5.1/Engine/Binaries/Win64/
+LogInit: Allocator: Mimalloc
+LogInit: Installed Engine Build: 1
+LogDevObjectVersion: Number of dev versions registered: 35
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 4
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 40
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 37
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 3
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 20
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 45
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 13
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 3
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 15
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 80
+LogDevObjectVersion:   FortniteNC (5B4C06B7-2463-4AF8-805B-BF70CDF5D0DD): 10
+LogDevObjectVersion:   FortniteRelease (E7086368-6B23-4C58-8439-1B7016265E91): 4
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 10
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 10
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 41
+LogDevObjectVersion:   Dev-PhysicsMaterial-Chaos (B68FC16E-8B1B-42E2-B453-215C058844FE): 1
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogDevObjectVersion:   Dev-VirtualProduction (64F58936-FD1B-42BA-BA96-7289D5D0FA4E): 1
+LogDevObjectVersion:   UE5-Main (697DD581-E64F-41AB-AA4A-51ECBEB7B628): 88
+LogDevObjectVersion:   UE5-Release (D89B5E42-24BD-4D46-8412-ACA8DF641779): 41
+LogDevObjectVersion:   UE5-PrivateFrosty (59DA5D52-1232-4948-B878-597870B8E98B): 8
+LogDevObjectVersion:   UE5-Dev-Cooker (26075A32-730F-4708-88E9-8C32F1599D05): 0
+LogDevObjectVersion:   Dev-MediaFramework (6F0ED827-A609-4895-9C91-998D90180EA4): 2
+LogDevObjectVersion:   UE5-Dev-LWCRendering (30D58BE3-95EA-4282-A6E3-B159D8EBB06A): 1
+LogInit: Presizing for max 25165824 objects, including 0 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogInit: Object subsystem initialized
+LogConfig: Set CVar [[con.DebugEarlyDefault:1]]
+LogConfig: CVar [[con.DebugLateDefault:1]] deferred - dummy variable created
+LogConfig: CVar [[con.DebugLateCheat:1]] deferred - dummy variable created
+LogConfig: CVar [[LogNamedEventFilters:Frame *]] deferred - dummy variable created
+LogConfig: Set CVar [[r.setres:1280x720]]
+LogConfig: CVar [[framepro.ScopeMinTimeMicroseconds:10]] deferred - dummy variable created
+LogConfig: CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]] deferred - dummy variable created
+LogConfig: CVar [[QualityLevelMapping:high]] deferred - dummy variable created
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[r.Occlusion.SingleRHIThreadStall:1]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[r.Shadow.DetectVertexShaderLayerAtRuntime:1]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[r.VSync:0]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[r.RHICmdBypass:0]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [Engine]
+[2026.01.26-10.15.07:725][  0]LogConfig: CVar [[VisualizeCalibrationColorMaterialPath:/Engine/EngineMaterials/PPM_DefaultCalibrationColor.PPM_DefaultCalibrationColor]] deferred - dummy variable created
+[2026.01.26-10.15.07:725][  0]LogConfig: CVar [[VisualizeCalibrationGrayscaleMaterialPath:/Engine/EngineMaterials/PPM_DefaultCalibrationGrayscale.PPM_DefaultCalibrationGrayscale]] deferred - dummy variable created
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[r.GPUCrashDebugging:0]]
+[2026.01.26-10.15.07:725][  0]LogConfig: CVar [[MaxSkinBones:(Default=65536,PerPlatform=(("Mobile", 256)))]] deferred - dummy variable created
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[r.GenerateMeshDistanceFields:1]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[r.DynamicGlobalIlluminationMethod:1]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[r.ReflectionMethod:1]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[r.Shadow.Virtual.Enable:1]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[r.DefaultFeature.AutoExposure.ExtendDefaultLuminanceRange:1]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [Engine]
+[2026.01.26-10.15.07:725][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [Engine]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[s.AsyncLoadingThreadEnabled:1]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[s.EventDrivenLoaderEnabled:1]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[s.UseBackgroundLevelStreaming:1]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2026.01.26-10.15.07:725][  0]LogConfig: CVar [[s.MaxPackageSummarySize:16384]] deferred - dummy variable created
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[s.FlushStreamingOnExit:1]]
+[2026.01.26-10.15.07:725][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__SoundBase]] deferred - dummy variable created
+[2026.01.26-10.15.07:725][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__MaterialInterface]] deferred - dummy variable created
+[2026.01.26-10.15.07:725][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__DeviceProfileManager]] deferred - dummy variable created
+[2026.01.26-10.15.07:725][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [Engine]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[gc.SizeOfPermanentObjectPool:0]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[gc.FlushStreamingOnGC:0]]
+[2026.01.26-10.15.07:725][  0]LogConfig: Set CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Set CVar [[gc.AllowParallelGC:1]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Set CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Set CVar [[gc.MaxObjectsInEditor:25165824]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Set CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Set CVar [[gc.CreateGCClusters:1]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Set CVar [[gc.MinGCClusterSize:5]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Set CVar [[gc.AssetClustreringEnabled:0]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Set CVar [[gc.ActorClusteringEnabled:0]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Set CVar [[gc.BlueprintClusteringEnabled:0]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Set CVar [[gc.UseDisregardForGCOnDedicatedServers:0]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Set CVar [[gc.MultithreadedDestructionEnabled:1]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Set CVar [[gc.VerifyGCObjectNames:1]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Set CVar [[gc.VerifyUObjectsAreNotFGCObjects:0]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Set CVar [[gc.PendingKillEnabled:1]]
+[2026.01.26-10.15.07:726][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [Engine]
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[NetworkEmulationProfiles:(ProfileName="Average",ToolTip="Simulates average internet conditions")]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[NetworkEmulationProfiles:(ProfileName="Bad",ToolTip="Simulates laggy internet conditions")]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: Applying CVar settings from Section [/Script/UnrealEd.CookerSettings] File [Engine]
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[DefaultPVRTCQuality:1]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[DefaultASTCQualityBySpeed:1]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[DefaultASTCQualityBySize:3]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:WidgetBlueprint]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:GroupActor]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:MetaData]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ObjectRedirector]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NavMeshRenderingComponent]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ReflectionCaptureComponent]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:TextRenderComponent]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:Font]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:InterpCurveEdSetup]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:MaterialExpression]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NiagaraEmitter]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NiagaraScript]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleEmitter]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleLODLevel]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleModule]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:SubUVAnimation]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:SoundNode]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:GameplayEffectUIData]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:WidgetBlueprint]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:GroupActor]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:MetaData]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:ObjectRedirector]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:InterpCurveEdSetup]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[VersionedIntRValues:r.AllowStaticLighting]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[VersionedIntRValues:r.GBuffer]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[VersionedIntRValues:r.VelocityOutputPass]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[VersionedIntRValues:r.SelectiveBasePassOutputs]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[VersionedIntRValues:r.DBuffer]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.Symbols]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.GenerateSymbols]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.WriteSymbols]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.AllowUniqueSymbols]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.ExtraData]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.Optimize]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[VersionedIntRValues:r.CompileShadersForDevelopment]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[VersionedIntRValues:r.MobileHDR]] deferred - dummy variable created
+[2026.01.26-10.15.07:726][  0]LogConfig: CVar [[VersionedIntRValues:r.UsePreExposure]] deferred - dummy variable created
+[2026.01.26-10.15.07:728][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [Scalability]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.SkeletalMeshLODBias:0]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.ViewDistanceScale:1.0]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [Scalability]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.FXAA.Quality:4]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.TemporalAA.Quality:2]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.TSR.History.R11G11B10:1]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.TSR.History.ScreenPercentage:100]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.TSR.History.UpdateQuality:3]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.TSR.History.GrandReprojection:1]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.TSR.ShadingRejection.Flickering:1]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.TSR.Velocity.Extrapolation:1]]
+[2026.01.26-10.15.07:728][  0]LogConfig: CVar [[r.TSR.Velocity.HoleFill:1]] deferred - dummy variable created
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.TSR.RejectionAntiAliasingQuality:2]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [Scalability]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.LightFunctionQuality:1]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.ShadowQuality:5]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Shadow.MaxResolution:2048]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.DistanceFieldShadowing:1]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.DistanceFieldAO:1]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.AOQuality:2]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.VolumetricFog:1]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.CapsuleShadows:1]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Shadow.Virtual.MaxPhysicalPages:4096]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Shadow.Virtual.ResolutionLodBiasDirectional:-1.5]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Shadow.Virtual.ResolutionLodBiasLocal:0.0]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.RayCountDirectional:8]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.SamplesPerRayDirectional:4]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.RayCountLocal:8]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.SamplesPerRayLocal:4]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Applying CVar settings from Section [GlobalIlluminationQuality@3] File [Scalability]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Lumen.DiffuseIndirect.Allow:1]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.LumenScene.Radiosity.ProbeSpacing:4]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.LumenScene.Radiosity.HemisphereProbeResolution:4]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Lumen.TraceMeshSDFs.Allow:1]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution:32]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.RadianceCache.NumProbesToTraceBudget:300]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.ScreenSpaceBentNormal:1]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.DownsampleFactor:16]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.TracingOctahedronResolution:8]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.IrradianceFormat:0]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.StochasticInterpolation:0]]
+[2026.01.26-10.15.07:728][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.FullResolutionJitterWidth:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.TwoSidedFoliageBackfaceDiffuse:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.GridPixelSize:32]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.TraceFromVolume:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.TracingOctahedronResolution:3]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.RadianceCache.ProbeResolution:8]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.RadianceCache.NumProbesToTraceBudget:200]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.LumenScene.SurfaceCache.CardCaptureRefreshFraction:0.125]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Applying CVar settings from Section [ReflectionQuality@3] File [Scalability]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Lumen.Reflections.Allow:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Lumen.Reflections.DownsampleFactor:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyReflections.FrontLayer.Allow:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyReflections.FrontLayer.Enable:0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [Scalability]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.MotionBlurQuality:4]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.MotionBlur.HalfResGather:0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DepthOfFieldQuality:2]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.RenderTargetPoolMin:400]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.LensFlareQuality:2]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SceneColorFringeQuality:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.EyeAdaptationQuality:2]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.BloomQuality:5]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Bloom.ScreenPercentage:70.711]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.FastBlurThreshold:100]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Upscale.Quality:3]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.LightShaftQuality:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Filter.SizeScale:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Tonemapper.Quality:5]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [Scalability]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Streaming.MipBias:0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Streaming.Boost:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.MaxAnisotropy:8]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.VT.MaxAnisotropy:8]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Streaming.PoolSize:1000]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [Scalability]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.RefractionQuality:2]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SSR.Quality:3]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SceneColorFormat:4]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.DetailMode:2]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SSS.Scale:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SSS.SampleSet:2]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SSS.Quality:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SSS.HalfRes:0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SSGI.Quality:3]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.ParticleLightQuality:2]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2026.01.26-10.15.07:730][  0]LogConfig: CVar [[fx.Niagara.QualityLevel:3]] deferred - dummy variable created
+[2026.01.26-10.15.07:730][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [Scalability]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[foliage.DensityScale:1.0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[grass.DensityScale:1.0]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [Scalability]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2026.01.26-10.15.07:730][  0]LogConfig: CVar [[r.HairStrands.Interpolation.UseSingleGuide:0]] deferred - dummy variable created
+[2026.01.26-10.15.07:730][  0]LogConfig: Set CVar [[r.AnisotropicMaterials:1]]
+[2026.01.26-10.15.07:744][  0]LogD3D12RHI: Aftermath initialized
+[2026.01.26-10.15.07:744][  0]LogD3D12RHI: Loading WinPixEventRuntime.dll for PIX profiling (from ../../../Engine/Binaries/ThirdParty/Windows/WinPixEventRuntime/x64).
+[2026.01.26-10.15.07:953][  0]LogD3D12RHI: Found D3D12 adapter 0: Intel(R) UHD Graphics 630 (Max supported Feature Level 12_1, shader model 6.5)
+[2026.01.26-10.15.07:953][  0]LogD3D12RHI: Adapter has 128MB of dedicated video memory, 0MB of dedicated system memory, and 8111MB of shared system memory, 1 output[s]
+[2026.01.26-10.15.07:978][  0]LogD3D12RHI: Found D3D12 adapter 1: Microsoft Basic Render Driver (Max supported Feature Level 12_1, shader model 6.7)
+[2026.01.26-10.15.07:978][  0]LogD3D12RHI: Adapter has 0MB of dedicated video memory, 0MB of dedicated system memory, and 8111MB of shared system memory, 0 output[s]
+[2026.01.26-10.15.08:075][  0]LogD3D12RHI: Found D3D12 adapter 2: Intel(R) UHD Graphics 630 (Max supported Feature Level 12_1, shader model 6.5)
+[2026.01.26-10.15.08:075][  0]LogD3D12RHI: Adapter has 128MB of dedicated video memory, 0MB of dedicated system memory, and 8111MB of shared system memory, 0 output[s]
+[2026.01.26-10.15.08:075][  0]LogD3D12RHI: Chosen D3D12 Adapter Id = 0
+[2026.01.26-10.15.08:075][  0]LogRHI: D3D12 is not supported, falling back to D3D11 with Feature Level SM5
+[2026.01.26-10.15.08:084][  0]LogD3D11RHI: Loaded GFSDK_Aftermath_Lib.x64.dll
+[2026.01.26-10.15.08:084][  0]LogD3D11RHI: D3D11 min allowed feature level: 11_0
+[2026.01.26-10.15.08:084][  0]LogD3D11RHI: D3D11 max allowed feature level: 11_1
+[2026.01.26-10.15.08:084][  0]LogD3D11RHI: D3D11 adapters:
+[2026.01.26-10.15.08:085][  0]LogD3D11RHI: Testing D3D11 Adapter 0:
+[2026.01.26-10.15.08:085][  0]LogD3D11RHI:     Description : Intel(R) UHD Graphics 630
+[2026.01.26-10.15.08:085][  0]LogD3D11RHI:     VendorId    : 8086
+[2026.01.26-10.15.08:085][  0]LogD3D11RHI:     DeviceId    : 3e9b
+[2026.01.26-10.15.08:085][  0]LogD3D11RHI:     SubSysId    : 13421025
+[2026.01.26-10.15.08:085][  0]LogD3D11RHI:     Revision    : 0000
+[2026.01.26-10.15.08:085][  0]LogD3D11RHI:     DedicatedVideoMemory : 134217728 bytes
+[2026.01.26-10.15.08:085][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2026.01.26-10.15.08:085][  0]LogD3D11RHI:     SharedSystemMemory : 8505649152 bytes
+[2026.01.26-10.15.08:085][  0]LogD3D11RHI:     AdapterLuid : 0 65228
+[2026.01.26-10.15.08:308][  0]LogD3D11RHI:    0. 'Intel(R) UHD Graphics 630' (Feature Level 11_1)
+[2026.01.26-10.15.08:308][  0]LogD3D11RHI:       128/0/8111 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:1, VendorId:0x8086
+[2026.01.26-10.15.08:309][  0]LogD3D11RHI: Testing D3D11 Adapter 1:
+[2026.01.26-10.15.08:309][  0]LogD3D11RHI:     Description : Microsoft Basic Render Driver
+[2026.01.26-10.15.08:309][  0]LogD3D11RHI:     VendorId    : 1414
+[2026.01.26-10.15.08:309][  0]LogD3D11RHI:     DeviceId    : 008c
+[2026.01.26-10.15.08:309][  0]LogD3D11RHI:     SubSysId    : 0000
+[2026.01.26-10.15.08:309][  0]LogD3D11RHI:     Revision    : 0000
+[2026.01.26-10.15.08:309][  0]LogD3D11RHI:     DedicatedVideoMemory : 0 bytes
+[2026.01.26-10.15.08:309][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2026.01.26-10.15.08:309][  0]LogD3D11RHI:     SharedSystemMemory : 8505649152 bytes
+[2026.01.26-10.15.08:309][  0]LogD3D11RHI:     AdapterLuid : 0 66025
+[2026.01.26-10.15.08:314][  0]LogD3D11RHI:    1. 'Microsoft Basic Render Driver' (Feature Level 11_1)
+[2026.01.26-10.15.08:314][  0]LogD3D11RHI:       0/0/8111 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1414
+[2026.01.26-10.15.08:314][  0]LogD3D11RHI: Testing D3D11 Adapter 2:
+[2026.01.26-10.15.08:314][  0]LogD3D11RHI:     Description : Intel(R) UHD Graphics 630
+[2026.01.26-10.15.08:314][  0]LogD3D11RHI:     VendorId    : 8086
+[2026.01.26-10.15.08:314][  0]LogD3D11RHI:     DeviceId    : 3e9b
+[2026.01.26-10.15.08:314][  0]LogD3D11RHI:     SubSysId    : 13421025
+[2026.01.26-10.15.08:314][  0]LogD3D11RHI:     Revision    : 0000
+[2026.01.26-10.15.08:314][  0]LogD3D11RHI:     DedicatedVideoMemory : 134217728 bytes
+[2026.01.26-10.15.08:314][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2026.01.26-10.15.08:314][  0]LogD3D11RHI:     SharedSystemMemory : 8505649152 bytes
+[2026.01.26-10.15.08:314][  0]LogD3D11RHI:     AdapterLuid : 0 95781
+[2026.01.26-10.15.08:486][  0]LogD3D11RHI:    2. 'Intel(R) UHD Graphics 630' (Feature Level 11_1)
+[2026.01.26-10.15.08:486][  0]LogD3D11RHI:       128/0/8111 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x8086
+[2026.01.26-10.15.08:486][  0]LogD3D11RHI: Chosen D3D11 Adapter:
+[2026.01.26-10.15.08:486][  0]LogD3D11RHI:     Description : Intel(R) UHD Graphics 630
+[2026.01.26-10.15.08:486][  0]LogD3D11RHI:     VendorId    : 8086
+[2026.01.26-10.15.08:486][  0]LogD3D11RHI:     DeviceId    : 3e9b
+[2026.01.26-10.15.08:486][  0]LogD3D11RHI:     SubSysId    : 13421025
+[2026.01.26-10.15.08:486][  0]LogD3D11RHI:     Revision    : 0000
+[2026.01.26-10.15.08:486][  0]LogD3D11RHI:     DedicatedVideoMemory : 134217728 bytes
+[2026.01.26-10.15.08:486][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2026.01.26-10.15.08:486][  0]LogD3D11RHI:     SharedSystemMemory : 8505649152 bytes
+[2026.01.26-10.15.08:486][  0]LogD3D11RHI:     AdapterLuid : 0 65228
+[2026.01.26-10.15.08:486][  0]LogInit: Selected Device Profile: [WindowsEditor]
+[2026.01.26-10.15.08:486][  0]LogHAL: Display: Platform has ~ 16 GB [17011298304 / 17179869184 / 16], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.01.26-10.15.08:486][  0]LogDeviceProfileManager: Going up to parent DeviceProfile [Windows]
+[2026.01.26-10.15.08:486][  0]LogDeviceProfileManager: Going up to parent DeviceProfile []
+[2026.01.26-10.15.08:486][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2026.01.26-10.15.08:487][  0]LogConfig: Set CVar [[r.DumpShaderDebugInfo:2]]
+[2026.01.26-10.15.08:487][  0]LogConfig: Set CVar [[p.chaos.AllowCreatePhysxBodies:1]]
+[2026.01.26-10.15.08:487][  0]LogConfig: Set CVar [[fx.SkipVectorVMBackendOptimizations:1]]
+[2026.01.26-10.15.08:487][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [Engine]
+[2026.01.26-10.15.08:487][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [C:/Solid-Principle/AI-Avatar/AI_Avatar/Saved/Config/WindowsEditor/Editor.ini]
+[2026.01.26-10.15.08:487][  0]LogInit: Computer: LAPTOP-UHG14FR1
+[2026.01.26-10.15.08:487][  0]LogInit: User: Jude
+[2026.01.26-10.15.08:487][  0]LogInit: CPU Page size=4096, Cores=6
+[2026.01.26-10.15.08:487][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2026.01.26-10.15.08:487][  0]LogMemory: Memory total: Physical=15.8GB (16GB approx)
+[2026.01.26-10.15.08:487][  0]LogMemory: Platform Memory Stats for WindowsEditor
+[2026.01.26-10.15.08:487][  0]LogMemory: Process Physical Memory: 297.28 MB used, 324.88 MB peak
+[2026.01.26-10.15.08:487][  0]LogMemory: Process Virtual Memory: 276.82 MB used, 276.82 MB peak
+[2026.01.26-10.15.08:487][  0]LogMemory: Physical Memory: 13826.62 MB used,  2396.62 MB free, 16223.24 MB total
+[2026.01.26-10.15.08:488][  0]LogMemory: Virtual Memory: 25970.23 MB used,  7554.61 MB free, 33524.84 MB total
+[2026.01.26-10.15.08:488][  0]LogCsvProfiler: Display: Metadata set : extradevelopmentmemorymb="0"
+[2026.01.26-10.15.08:496][  0]LogWindows: WindowsPlatformFeatures enabled
+[2026.01.26-10.15.08:514][  0]LogInit: Physics initialised using underlying interface: Chaos
+[2026.01.26-10.15.08:517][  0]LogInit: Using OS detected language (en-US).
+[2026.01.26-10.15.08:517][  0]LogInit: Using OS detected locale (en-SE).
+[2026.01.26-10.15.08:539][  0]LogTextLocalizationManager: No specific localization for 'en-US' exists, so 'en' will be used for the language.
+[2026.01.26-10.15.08:748][  0]LogInit: Setting process to per monitor DPI aware
+[2026.01.26-10.15.08:775][  0]LogWindowsTextInputMethodSystem: Available input methods:
+[2026.01.26-10.15.08:775][  0]LogWindowsTextInputMethodSystem:   - English (United States) - (Keyboard).
+[2026.01.26-10.15.08:775][  0]LogWindowsTextInputMethodSystem:   - English (United Kingdom) - (Keyboard).
+[2026.01.26-10.15.08:775][  0]LogWindowsTextInputMethodSystem:   - Swedish (Sweden) - (Keyboard).
+[2026.01.26-10.15.08:775][  0]LogWindowsTextInputMethodSystem:   - English (Sweden) - Touch Input Correction (TSF IME).
+[2026.01.26-10.15.08:776][  0]LogWindowsTextInputMethodSystem: Activated input method: Swedish (Sweden) - (Keyboard).
+[2026.01.26-10.15.08:801][  0]LogSlate: New Slate User Created. Platform User Id 0, User Index 0, Is Virtual User: 0
+[2026.01.26-10.15.08:801][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2026.01.26-10.15.09:151][  0]LogRHI: D3D12 is not supported, falling back to D3D11 with Feature Level SM5
+[2026.01.26-10.15.09:152][  0]LogWindows: Attached monitors:
+[2026.01.26-10.15.09:152][  0]LogWindows:     resolution: 1920x1080, work area: (0, 0) -> (1920, 1032), device: '\\.\DISPLAY1' [PRIMARY]
+[2026.01.26-10.15.09:152][  0]LogWindows: Found 1 attached monitors.
+[2026.01.26-10.15.09:152][  0]LogWindows: Gathering driver information using Windows Setup API
+[2026.01.26-10.15.09:152][  0]LogRHI: RHI Adapter Info:
+[2026.01.26-10.15.09:152][  0]LogRHI:             Name: Intel(R) UHD Graphics 630
+[2026.01.26-10.15.09:152][  0]LogRHI:   Driver Version: 31.0.101.2115 (internal:31.0.101.2115, unified:101.2115)
+[2026.01.26-10.15.09:152][  0]LogRHI:      Driver Date: 11-16-2022
+[2026.01.26-10.15.09:152][  0]LogD3D11RHI: Creating new Direct3DDevice
+[2026.01.26-10.15.09:152][  0]LogD3D11RHI:     GPU DeviceId: 0x3e9b (for the marketing name, search the web for "GPU Device Id")
+[2026.01.26-10.15.09:152][  0]LogRHI: Texture pool is 1523 MB (70% of 2176 MB)
+[2026.01.26-10.15.09:157][  0]LogD3D11RHI: Creating D3DDevice using adapter:
+[2026.01.26-10.15.09:157][  0]LogD3D11RHI:     Description : Intel(R) UHD Graphics 630
+[2026.01.26-10.15.09:157][  0]LogD3D11RHI:     VendorId    : 8086
+[2026.01.26-10.15.09:157][  0]LogD3D11RHI:     DeviceId    : 3e9b
+[2026.01.26-10.15.09:157][  0]LogD3D11RHI:     SubSysId    : 13421025
+[2026.01.26-10.15.09:157][  0]LogD3D11RHI:     Revision    : 0000
+[2026.01.26-10.15.09:157][  0]LogD3D11RHI:     DedicatedVideoMemory : 134217728 bytes
+[2026.01.26-10.15.09:157][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2026.01.26-10.15.09:157][  0]LogD3D11RHI:     SharedSystemMemory : 8505649152 bytes
+[2026.01.26-10.15.09:157][  0]LogD3D11RHI:     AdapterLuid : 0 65228
+[2026.01.26-10.15.09:361][  0]LogD3D11RHI: Intel Extensions loaded requested version for UAVOverlap: 1.1.0
+[2026.01.26-10.15.09:361][  0]LogD3D11RHI: Intel Extensions Framework enabled
+[2026.01.26-10.15.09:361][  0]LogD3D11RHI: RHI does not have support for 64 bit atomics
+[2026.01.26-10.15.09:363][  0]LogD3D11RHI: [IntelMetricsDiscovery] Started
+[2026.01.26-10.15.09:363][  0]LogD3D11RHI: Async texture creation enabled
+[2026.01.26-10.15.09:363][  0]LogD3D11RHI: D3D11_MAP_WRITE_NO_OVERWRITE for dynamic buffer SRVs is supported
+[2026.01.26-10.15.09:363][  0]LogD3D11RHI: Array index from any shader is supported
+[2026.01.26-10.15.09:374][  0]LogD3D11RHI: GPU Timing Frequency: 12.000048 (Debug: 2 0)
+[2026.01.26-10.15.09:388][  0]LogTurnkeySupport: Running Turnkey SDK detection: ' -ScriptsForProject="C:/Solid-Principle/AI-Avatar/AI_Avatar/AI_Avatar.uproject" Turnkey -utf8output -WaitForUATMutex -command=VerifySdk -ReportFilename="C:/Solid-Principle/AI-Avatar/AI_Avatar/Intermediate/TurnkeyReport_0.log" -log="C:/Solid-Principle/AI-Avatar/AI_Avatar/Intermediate/TurnkeyLog_0.log" -project="C:/Solid-Principle/AI-Avatar/AI_Avatar/AI_Avatar.uproject"  -platform=all'
+[2026.01.26-10.15.09:388][  0]LogMonitoredProcess: Running Serialized UAT: [ cmd.exe /c ""C:/Program Files/Epic Games/UE_5.1/Engine/Build/BatchFiles/RunUAT.bat"  -ScriptsForProject="C:/Solid-Principle/AI-Avatar/AI_Avatar/AI_Avatar.uproject" Turnkey -utf8output -WaitForUATMutex -command=VerifySdk -ReportFilename="C:/Solid-Principle/AI-Avatar/AI_Avatar/Intermediate/TurnkeyReport_0.log" -log="C:/Solid-Principle/AI-Avatar/AI_Avatar/Intermediate/TurnkeyLog_0.log" -project="C:/Solid-Principle/AI-Avatar/AI_Avatar/AI_Avatar.uproject"  -platform=all" ]
+[2026.01.26-10.15.09:436][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatASTC
+[2026.01.26-10.15.09:436][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatDXT
+[2026.01.26-10.15.09:436][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatETC2
+[2026.01.26-10.15.09:436][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatIntelISPCTexComp
+[2026.01.26-10.15.09:436][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatUncompressed
+[2026.01.26-10.15.09:436][  0]LogTextureFormatOodle: Display: Oodle Texture TFO init; latest sdk version = 2.9.8
+[2026.01.26-10.15.09:436][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.5.dll
+[2026.01.26-10.15.09:438][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.6.dll
+[2026.01.26-10.15.09:440][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.7.dll
+[2026.01.26-10.15.09:441][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.8.dll
+[2026.01.26-10.15.09:442][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatOodle
+[2026.01.26-10.15.09:452][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android'
+[2026.01.26-10.15.09:452][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTC'
+[2026.01.26-10.15.09:452][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXT'
+[2026.01.26-10.15.09:452][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2'
+[2026.01.26-10.15.09:452][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AndroidClient'
+[2026.01.26-10.15.09:452][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTCClient'
+[2026.01.26-10.15.09:452][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXTClient'
+[2026.01.26-10.15.09:452][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2Client'
+[2026.01.26-10.15.09:452][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_Multi'
+[2026.01.26-10.15.09:452][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_MultiClient'
+[2026.01.26-10.15.09:500][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'HoloLens'
+[2026.01.26-10.15.09:500][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'HoloLensClient'
+[2026.01.26-10.15.09:506][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+[2026.01.26-10.15.09:506][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+[2026.01.26-10.15.09:511][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Linux'
+[2026.01.26-10.15.09:511][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxEditor'
+[2026.01.26-10.15.09:511][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxServer'
+[2026.01.26-10.15.09:511][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxClient'
+[2026.01.26-10.15.09:516][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxArm64'
+[2026.01.26-10.15.09:516][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxArm64Server'
+[2026.01.26-10.15.09:516][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxArm64Client'
+[2026.01.26-10.15.09:519][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+[2026.01.26-10.15.09:519][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+[2026.01.26-10.15.09:529][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2026.01.26-10.15.09:529][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsEditor'
+[2026.01.26-10.15.09:529][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2026.01.26-10.15.09:529][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2026.01.26-10.15.09:529][  0]LogTargetPlatformManager: Display: Building Assets For WindowsEditor
+[2026.01.26-10.15.09:540][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2026.01.26-10.15.09:544][  0]LogTargetPlatformManager: Unable to find audio format BINKA from hinted modules, loading all potential format modules to find it
+[2026.01.26-10.15.09:544][  0]LogTargetPlatformManager: Loaded format module AudioFormatADPCM
+[2026.01.26-10.15.09:544][  0]LogTargetPlatformManager:   ADPCM
+[2026.01.26-10.15.09:544][  0]LogTargetPlatformManager:   PCM
+[2026.01.26-10.15.09:548][  0]LogTargetPlatformManager: Loaded format module AudioFormatBink
+[2026.01.26-10.15.09:548][  0]LogTargetPlatformManager:   BINKA
+[2026.01.26-10.15.09:548][  0]LogTargetPlatformManager: Loaded format module AudioFormatOgg
+[2026.01.26-10.15.09:548][  0]LogTargetPlatformManager:   OGG
+[2026.01.26-10.15.09:548][  0]LogTargetPlatformManager: Loaded format module AudioFormatOpus
+[2026.01.26-10.15.09:548][  0]LogTargetPlatformManager:   OPUS
+[2026.01.26-10.15.09:638][  0]LogTargetPlatformManager: Unable to find shader format SF_METAL from hinted modules, loading all potential format modules to find it
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager: Loaded format module MetalShaderFormat
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager:   SF_METAL
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager:   SF_METAL_MRT
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager:   SF_METAL_TVOS
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager:   SF_METAL_MRT_TVOS
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager:   SF_METAL_SM5
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager:   SF_METAL_MACES3_1
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager:   SF_METAL_MRT_MAC
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager: Loaded format module ShaderFormatD3D
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager:   PCD3D_SM6
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager:   PCD3D_SM5
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager:   PCD3D_ES31
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager:   D3D_ES3_1_HOLOLENS
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager: Loaded format module ShaderFormatOpenGL
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager:   GLSL_150_ES31
+[2026.01.26-10.15.09:649][  0]LogTargetPlatformManager:   GLSL_ES3_1_ANDROID
+[2026.01.26-10.15.09:658][  0]LogTargetPlatformManager: Loaded format module ShaderFormatVectorVM
+[2026.01.26-10.15.09:658][  0]LogTargetPlatformManager:   VVM_1_0
+[2026.01.26-10.15.09:658][  0]LogTargetPlatformManager: Loaded format module VulkanShaderFormat
+[2026.01.26-10.15.09:658][  0]LogTargetPlatformManager:   SF_VULKAN_SM5
+[2026.01.26-10.15.09:658][  0]LogTargetPlatformManager:   SF_VULKAN_ES31_ANDROID
+[2026.01.26-10.15.09:658][  0]LogTargetPlatformManager:   SF_VULKAN_ES31
+[2026.01.26-10.15.09:658][  0]LogTargetPlatformManager:   SF_VULKAN_SM5_ANDROID
+[2026.01.26-10.15.09:658][  0]LogRendererCore: Ray tracing is disabled. Reason: disabled through project setting (r.RayTracing=0).
+[2026.01.26-10.15.09:663][  0]LogDerivedDataCache: FDerivedDataBackendGraph: Pak pak cache file ../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/DerivedDataCache/DDC.ddp not found, will not use a pak cache.
+[2026.01.26-10.15.09:664][  0]LogDerivedDataCache: Unable to find inner node Pak for hierarchy Hierarchy.
+[2026.01.26-10.15.09:664][  0]LogDerivedDataCache: FDerivedDataBackendGraph: CompressedPak pak cache file ../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.01.26-10.15.09:664][  0]LogDerivedDataCache: Unable to find inner node CompressedPak for hierarchy Hierarchy.
+[2026.01.26-10.15.09:690][  0]LogDerivedDataCache: Display: ../../../Engine/DerivedDataCache/Compressed.ddp: Opened pak cache for reading. (1363 MiB)
+[2026.01.26-10.15.09:690][  0]LogDerivedDataCache: FDerivedDataBackendGraph: EnterprisePak pak cache file ../../../Enterprise/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.01.26-10.15.09:690][  0]LogDerivedDataCache: Unable to find inner node EnterprisePak for hierarchy Hierarchy.
+[2026.01.26-10.15.09:720][  0]LogDerivedDataCache: Speed tests for C:/Users/Jude/AppData/Local/UnrealEngine/Common/DerivedDataCache took 0.02 seconds
+[2026.01.26-10.15.09:720][  0]LogDerivedDataCache: Display: Performance to C:/Users/Jude/AppData/Local/UnrealEngine/Common/DerivedDataCache: Latency=0.10ms. RandomReadSpeed=181.40MBs, RandomWriteSpeed=93.96MBs. Assigned SpeedClass 'Local'
+[2026.01.26-10.15.09:726][  0]LogDerivedDataCache: Using Local data cache path C:/Users/Jude/AppData/Local/UnrealEngine/Common/DerivedDataCache: Writable
+[2026.01.26-10.15.09:726][  0]LogDerivedDataCache: Shared data cache path not found in *engine.ini, will not use an Shared cache.
+[2026.01.26-10.15.09:726][  0]LogDerivedDataCache: Unable to find inner node Shared for hierarchy Hierarchy.
+[2026.01.26-10.15.09:726][  0]LogVirtualization: Display: VirtualizationSystem name found in ini file: None
+[2026.01.26-10.15.09:727][  0]LogVirtualization: Display: FNullVirtualizationSystem mounted, virtualization will be disabled
+[2026.01.26-10.15.09:727][  0]LogShaderCompilers: Guid format shader working directory is -9 characters bigger than the processId version (../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Intermediate/Shaders/WorkingDirectory/33712/).
+[2026.01.26-10.15.09:727][  0]LogShaderCompilers: Cleaned the shader compiler working directory 'C:/Users/Jude/AppData/Local/Temp/UnrealShaderWorkingDir/8E45ABE8490AF94D59836288C7C69604/'.
+[2026.01.26-10.15.09:728][  0]LogXGEController: Cannot use XGE Controller as Incredibuild is not installed on this machine.
+[2026.01.26-10.15.09:728][  0]LogShaderCompilers: Display: Using Local Shader Compiler with 9 workers.
+[2026.01.26-10.15.11:310][  0]LogShaderCompilers: Display: Compiling shader autogen file: ../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Intermediate/ShaderAutogen/PCD3D_SM5/AutogenShaderHeaders.ush
+[2026.01.26-10.15.11:310][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2026.01.26-10.15.11:745][  0]LogTurnkeySupport: Completed SDK detection: ExitCode = 0
+[2026.01.26-10.15.12:074][  0]LogSlate: Using FreeType 2.10.0
+[2026.01.26-10.15.12:077][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2026.01.26-10.15.12:125][  0]LogAssetRegistry: FAssetRegistry took 0.0131 seconds to start up
+[2026.01.26-10.15.12:134][  0]LogEditorDomain: Display: EditorDomain is Disabled
+[2026.01.26-10.15.12:339][  0]LogTexture: Display: Texture Encode Speed: FinalIfAvailable (editor).
+[2026.01.26-10.15.12:831][  0]LogInit: Selected Device Profile: [WindowsEditor]
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: Available device profiles:
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: 	[00000A6B67C49800][00000A6B61A39000 52] GlobalDefaults, 
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: 	[00000A6B67C4BC00][00000A6B61472800 52] Windows, 
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: 	[00000A6B67C4BE00][00000A6B60FD2800 52] WindowsEditor, 
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: 	[00000A6B67C4B000][00000A6B61C85000 52] WindowsServer, 
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: 	[00000A6B67C49C00][00000A6B583B7800 52] WindowsClient, 
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: 	[00000A6B67C49400][00000A6B686C0000 52] IOS, 
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: 	[00000A6B67C4B800][00000A6B686C5000 52] iPadAir2, 
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: 	[00000A6B67C4C800][00000A6B686CA000 52] IPadPro, 
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: 	[00000A6B67C4CA00][00000A6B686C7800 52] iPadAir3, 
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: 	[00000A6B67C4C400][00000A6B686CC800 52] iPadAir4, 
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: 	[00000A6B67C4A200][00000A6B61C87800 52] iPadAir5, 
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: 	[00000A6B67C4BA00][00000A6B686D0000 52] iPadMini4, 
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: 	[00000A6B67C4CE00][00000A6B686D5000 52] iPadMini5, 
+[2026.01.26-10.15.12:831][  0]LogDeviceProfileManager: 	[00000A6B67C4AA00][00000A6B686D7800 52] iPadMini6, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4E400][00000A6B686C2800 52] iPhone6S, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4E600][00000A6B686DC800 52] iPhone7, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4E800][00000A6B686DA000 52] iPodTouch7, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4AE00][00000A6B686E0000 52] iPhone6SPlus, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4D800][00000A6B686E5000 52] iPhone7Plus, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4A600][00000A6B686E7800 52] iPhoneSE, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4B600][00000A6B686EA000 52] iPhone8, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4B200][00000A6B686EC800 52] iPhone8Plus, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4CC00][00000A6B686D2800 52] iPhoneX, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4EE00][00000A6B686F0000 52] iPhoneXS, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4DC00][00000A6B686F5000 52] iPhoneXSMax, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4A800][00000A6B686F7800 52] iPhoneXR, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4A000][00000A6B686FA000 52] iPhone11, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4E000][00000A6B686FC800 52] iPhone11Pro, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4DA00][00000A6B686E2800 52] iPhone11ProMax, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4DE00][00000A6B68700000 52] iPhoneSE2, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4D600][00000A6B68705000 52] iPhone12Mini, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C49A00][00000A6B68707800 52] iPhone12, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C49200][00000A6B6870A000 52] iPhone12Pro, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4B400][00000A6B6870C800 52] iPhone12ProMax, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4EC00][00000A6B686F2800 52] iPhone13Mini, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4C000][00000A6B687D0000 52] iPhone13, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4F000][00000A6B687D5000 52] iPhone13Pro, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4D000][00000A6B687D7800 52] iPhone13ProMax, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4FE00][00000A6B687DA000 52] iPhoneSE3, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4E200][00000A6B687DC800 52] iPhone14, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4FA00][00000A6B68702800 52] iPhone14Plus, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4C600][00000A6B687E0000 52] iPhone14Pro, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4EA00][00000A6B687E5000 52] iPhone14ProMax, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B67C4F200][00000A6B687E7800 52] iPadPro105, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B62505E00][00000A6B687EA000 52] iPadPro129, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68730000][00000A6B687EC800 52] iPadPro97, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68731200][00000A6B687D2800 52] iPadPro2_129, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68731000][00000A6B687F0000 52] iPad5, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68731E00][00000A6B687F5000 52] iPad6, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68730800][00000A6B687F7800 52] iPad7, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68731C00][00000A6B687FA000 52] iPad8, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68731600][00000A6B687FC800 52] iPad9, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68730400][00000A6B687E2800 52] iPad10, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68732000][00000A6B68720000 52] iPadPro11, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68731400][00000A6B68725000 52] iPadPro2_11, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68732E00][00000A6B68727800 52] iPadPro3_11, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68730200][00000A6B6872A000 52] iPadPro4_11, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68732A00][00000A6B6872C800 52] iPadPro3_129, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68730600][00000A6B687F2800 52] iPadPro4_129, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68731A00][00000A6B68740000 52] iPadPro5_129, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68732200][00000A6B68745000 52] iPadPro6_129, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68733000][00000A6B68747800 52] AppleTV, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68730C00][00000A6B6874A000 52] AppleTV4K, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68733E00][00000A6B6874C800 52] AppleTV2_4K, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68732600][00000A6B68722800 52] TVOS, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68734A00][00000A6B68752800 52] Mac, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68734C00][00000A6B68750000 52] MacEditor, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68734000][00000A6B68757800 52] MacClient, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68734400][00000A6B6875A000 52] MacServer, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68735000][00000A6B68742800 52] Linux, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68735200][00000A6B6875C800 52] LinuxEditor, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68734600][00000A6B687B0000 52] LinuxArm64Editor, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68734800][00000A6B687B5000 52] LinuxArm64, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68735E00][00000A6B687B7800 52] LinuxClient, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68733600][00000A6B687BA000 52] LinuxArm64Client, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68734E00][00000A6B687BC800 52] LinuxServer, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68733800][00000A6B68755000 52] LinuxArm64Server, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68732400][00000A6B68760000 52] Android, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68731800][00000A6B68765000 52] Android_Preview_OpenGL, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68730A00][00000A6B68767800 52] Android_Preview_Vulkan, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68735C00][00000A6B6876A000 52] Android_Low, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68732800][00000A6B6876C800 52] Android_Mid, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68735600][00000A6B687B2800 52] Android_High, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68735A00][00000A6B68770000 52] Android_Default, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68730E00][00000A6B68775000 52] Android_Adreno4xx, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68736000][00000A6B68777800 52] Android_Adreno5xx_Low, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68732C00][00000A6B6877A000 52] Android_Adreno5xx, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68736E00][00000A6B6877C800 52] Android_Adreno6xx, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68733400][00000A6B68762800 52] Android_Adreno6xx_Vulkan, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68736A00][00000A6B68780000 52] Android_Adreno7xx, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68735800][00000A6B68785000 52] Android_Adreno7xx_Vulkan, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68733C00][00000A6B68787800 52] Android_Mali_T6xx, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68736200][00000A6B6878A000 52] Android_Mali_T7xx, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68737000][00000A6B6878C800 52] Android_Mali_T8xx, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68733A00][00000A6B68772800 52] Android_Mali_G71, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68737E00][00000A6B68790000 52] Android_Mali_G72, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68736600][00000A6B68795000 52] Android_Mali_G72_Vulkan, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68737A00][00000A6B68797800 52] Android_Mali_G76, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68735400][00000A6B6879A000 52] Android_Mali_G76_Vulkan, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68733200][00000A6B6879C800 52] Android_Mali_G77, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68737200][00000A6B68782800 52] Android_Mali_G77_Vulkan, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68738000][00000A6B687A0000 52] Android_Mali_G78, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68736800][00000A6B687A5000 52] Android_Mali_G78_Vulkan, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68738E00][00000A6B687A7800 52] Android_Mali_G710, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68737600][00000A6B687AA000 52] Android_Mali_G710_Vulkan, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68738A00][00000A6B687AC800 52] Android_Xclipse_920, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68734200][00000A6B68792800 52] Android_Xclipse_920_Vulkan, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68736C00][00000A6B69020000 52] Android_Vulkan_SM5, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68738200][00000A6B69025000 52] Android_PowerVR_G6xxx, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68739000][00000A6B69027800 52] Android_PowerVR_GT7xxx, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68738400][00000A6B6902A000 52] Android_PowerVR_GE8xxx, 
+[2026.01.26-10.15.12:832][  0]LogDeviceProfileManager: 	[00000A6B68739A00][00000A6B6902C800 52] Android_PowerVR_GM9xxx, 
+[2026.01.26-10.15.12:834][  0]LogDeviceProfileManager: 	[00000A6B68738600][00000A6B687A2800 52] Android_PowerVR_GM9xxx_Vulkan, 
+[2026.01.26-10.15.12:834][  0]LogDeviceProfileManager: 	[00000A6B68739800][00000A6B69040000 52] Android_TegraK1, 
+[2026.01.26-10.15.12:834][  0]LogDeviceProfileManager: 	[00000A6B68739200][00000A6B69045000 52] Android_Unknown_Vulkan, 
+[2026.01.26-10.15.12:834][  0]LogDeviceProfileManager: 	[00000A6B6873A000][00000A6B69047800 52] Oculus_Quest, 
+[2026.01.26-10.15.12:834][  0]LogDeviceProfileManager: 	[00000A6B68739400][00000A6B6904A000 52] Oculus_Quest2, 
+[2026.01.26-10.15.12:834][  0]LogDeviceProfileManager: 	[00000A6B68739600][00000A6B6904C800 52] HoloLens, 
+[2026.01.26-10.15.12:834][  0]LogDeviceProfileManager: Active device profile: [00000A6B67C4BE00][00000A6B60FD2800 52] WindowsEditor
+[2026.01.26-10.15.12:834][  0]LogCsvProfiler: Display: Metadata set : deviceprofile="WindowsEditor"
+[2026.01.26-10.15.12:834][  0]LogShaderCompilers: Display: Compiling shader autogen file: ../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
+[2026.01.26-10.15.12:834][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2026.01.26-10.15.12:834][  0]LogShaderCompilers: Display: Compiling shader autogen file: ../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Intermediate/ShaderAutogen/PCD3D_ES3_1/AutogenShaderHeaders.ush
+[2026.01.26-10.15.12:834][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2026.01.26-10.15.12:837][  0]LogTurnkeySupport: Turnkey Platform: Android: (Status=Invalid, Allowed_Sdk=r25b, Current_Sdk=, Allowed_AutoSdk=r25b, Current_AutoSdk=, Flags="Platform_InvalidHostPrerequisites", Error="Android Studio is not installed correctly.|Android SDK directory is not set correctly.")
+[2026.01.26-10.15.12:837][  0]LogTurnkeySupport: Turnkey Platform: IOS: (Status=Invalid, MinAllowed_Sdk=1100.0.0.0, MaxAllowed_Sdk=1499.0, Current_Sdk=, Allowed_AutoSdk=13.3, Current_AutoSdk=, Flags="Platform_ValidHostPrerequisites")
+[2026.01.26-10.15.12:837][  0]LogTurnkeySupport: Turnkey Platform: Linux: (Status=Invalid, Allowed_Sdk=v20_clang-13.0.1-centos7, Current_Sdk=, Allowed_AutoSdk=v20_clang-13.0.1-centos7, Current_AutoSdk=, Flags="Platform_ValidHostPrerequisites")
+[2026.01.26-10.15.12:837][  0]LogTurnkeySupport: Turnkey Platform: LinuxArm64: (Status=Invalid, Allowed_Sdk=v20_clang-13.0.1-centos7, Current_Sdk=, Allowed_AutoSdk=v20_clang-13.0.1-centos7, Current_AutoSdk=, Flags="Platform_ValidHostPrerequisites")
+[2026.01.26-10.15.12:837][  0]LogTurnkeySupport: Turnkey Platform: Win64: (Status=Invalid, MinAllowed_Sdk=10.0.00000.0, MaxAllowed_Sdk=10.9.99999.0, Current_Sdk=, Allowed_AutoSdk=10.0.18362.0, Current_AutoSdk=, Flags="Platform_ValidHostPrerequisites")
+[2026.01.26-10.15.12:842][  0]LogTurnkeySupport: Running Turnkey device detection: ' -ScriptsForProject="C:/Solid-Principle/AI-Avatar/AI_Avatar/AI_Avatar.uproject" Turnkey -utf8output -WaitForUATMutex -command=VerifySdk -ReportFilename="C:/Solid-Principle/AI-Avatar/AI_Avatar/Intermediate/TurnkeyReport_1.log" -log="C:/Solid-Principle/AI-Avatar/AI_Avatar/Intermediate/TurnkeyLog_1.log" -project="C:/Solid-Principle/AI-Avatar/AI_Avatar/AI_Avatar.uproject"  -Device=Win64@LAPTOP-UHG14FR1'
+[2026.01.26-10.15.12:842][  0]LogMonitoredProcess: Running Serialized UAT: [ cmd.exe /c ""C:/Program Files/Epic Games/UE_5.1/Engine/Build/BatchFiles/RunUAT.bat"  -ScriptsForProject="C:/Solid-Principle/AI-Avatar/AI_Avatar/AI_Avatar.uproject" Turnkey -utf8output -WaitForUATMutex -command=VerifySdk -ReportFilename="C:/Solid-Principle/AI-Avatar/AI_Avatar/Intermediate/TurnkeyReport_1.log" -log="C:/Solid-Principle/AI-Avatar/AI_Avatar/Intermediate/TurnkeyLog_1.log" -project="C:/Solid-Principle/AI-Avatar/AI_Avatar/AI_Avatar.uproject"  -Device=Win64@LAPTOP-UHG14FR1" -nocompile -nocompileuat ]
+[2026.01.26-10.15.12:940][  0]LogTexture: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO Off Lambda=0, Effort=Normal
+[2026.01.26-10.15.13:183][  0]LogMaterial: Display: WorldGridMaterial-SM5-Default: MATSM_01614A42F67F4FFC8600AD04D15D199F_PCD3D_SM5_165125214__BC5N_NoCCBN_NoIris_DEV_SL_GV_PreExp_DBuf_UnInt_DXC0_VFO_SKYATM_SKYHF_SLWDFS_gs1_sdct_VT-0-0-1-0_DF_VED_Aniso-1_ComprOodle_Compr2_Lev6_ExclNonPipSh-1_LWC-2097152_3821117834D223CF754F51059EF2CB96AE54674576_Num_SM5_FL_0000000d_MFA_00000008_V_B6A0A753ED62499D8F30931E61FCAB05_0_DB3E993F4E2E98B305AD13B92D8C5DA5_5ED0A2783F630BA5CB3EC77766BEDE91B3ED4A5F___TShadowDepthPSPixelShadowDepth_PerspectiveCorrectF449D5DEDCF833608913E6CD8B760EAB37A0558772C96EE55043153763054472F92891367BC849EC_FLumenCardPS<false>C99F08DFC47581645B636159483DE183E5DB9135B4AFBC835B0E8511B596BB98C6C375E96F613E4D_TShadowDepthPSPixelShadowDepth_NonPerspectiveCorrectF449D5DEDCF833608913E6CD8B760EAB37A055875D9003A07122BE7BD2876C98DF8D858F5E00365D_TShadowDepthVSVertexShadowDepth_OutputDepthPositionOnly566268C17842BE32F7F4196A64F1F860A951687BFCFDE4884D635EDF4F18BD3392801DB627240626_TLightMapDensityPSTLightMapPolicyHQC84C3C8B1FA855658F9C0A2A371DDABD1F79452E29E8E0F5F6FD2EDF413A1250AA7BE6E52C951D64_TBasePassPSFPrecomputedVolumetricLightmapLightingPolicySkylightA50322446B83A4AA2D12EFC7A6D5C9AEFA80435C72C399F00EA0D8E90CF7BA4C61EF5A3EF74973E9_TBasePassPSTLightMapPolicyLQSkylightA50322446B83A4AA2D12EFC7A6D5C9AEFA80435C2E4EA8FEEED7EE52C208FC54424FEDB2CB987C3B_FLandscapeGrassWeightVSCE760ED4917D7AE7004CF8C6F5F4499E9B97C589A469FA5FCF448A131F926D214995E53915A18256_TLightMapDensityVSFNoLightMapPolicyC84C3C8B1FA855658F9C0A2A371DDABD1F79452E891C1124EC1B5DB941DF1BA5FABB4BBFA352223F_TBasePassPSTDistanceFieldShadowsAndLightMapPolicyHQA50322446B83A4AA2D12EFC7A6D5C9AEFA80435C69888500E07A0F62E3747DCAFAE5FAC8F032AD04_FHitProxyVS7C36940791A54FBE6A358BA344C8BFAD3CAD2B93B282128ADBC0C8F2E22B2C5B575EEDED30A8B7B8_FHitProxyPSF2A8FCCDF8BB1EBC7BCC3C20C862B59EB528CDEF2A74A59EB00EA821209C26349094BBB03F4D6ED5_FLandscapeGrassWeightPSCE760ED4917D7AE7004CF8C6F5F4499E9B97C589106C943CF2E5C6D33DAE5FDC4A4E9B8232B7C78A_TBasePassPSFNoLightMapPolicyA50322446B83A4AA2D12EFC7A6D5C9AEFA80435C6C8686026B054D9BD961D4C440F5FDD54CA38C07_TShadowDepthVSVertexShadowDepth_OutputDepth566268C17842BE32F7F4196A64F1F860A951687B5C128A2F6D1507D174ED09775E1D5BB050F02683_TDepthOnlyVS<true>77E78BED1A1AECF5E6A7B716F216702EBC4CCE9C2A9A9EB6F6AEC78D04ED0798341235919F1C7EA3_FLandscapePhysicalMaterialPS9BD56FDC1A69F5A3842C3E86AD24E497CDE01F1CBD4AAA5E1E701CB0F79C3E8D450BEF8AC937258A_TLightMapDensityVSFDummyLightMapPolicyC84C3C8B1FA855658F9C0A2A371DDABD1F79452EA8D01D556A2A6347711968CC5B2C44E20848E17B_FLumenCardVSAC81B5EC2471BF6EB1C6B5C0DED961C1BBCB3000617646237FDC69FB38D590AA0B687E0FB01A281E_TBasePassVSFPrecomputedVolumetricLightmapLightingPolicyD04A42A3D7B4A6D063A7A38C2B9ADF7F0EFD6279FB996F0BE2BDCDA243D4A21F958EA439EF10418F_TBasePassPSTDistanceFieldShadowsAndLightMapPolicyHQSkylightA50322446B83A4AA2D12EFC7A6D5C9AEFA80435CE098E06E3A7ED4E7D0AE384D374798EAC9E671FB_TBasePassPSFPrecomputedVolumetricLightmapLightingPolicyA50322446B83A4AA2D12EFC7A6D5C9AEFA80435C1BF2DD414CE38D1A46E8BD153A9AAA4080A3ED8A_TBasePassPSTLightMapPolicyHQA50322446B83A4AA2D12EFC7A6D5C9AEFA80435C26BD9FE44090B7A8EDCBBA02B66941E951A0847F_TLightMapDensityPSFDummyLightMapPolicyC84C3C8B1FA855658F9C0A2A371DDABD1F79452E696F9EC07D698191FA845F9186A9C2C14B87D692_TBasePassPSFCachedPointIndirectLightingPolicySkylightA50322446B83A4AA2D12EFC7A6D5C9AEFA80435CEA781543209A66E56FAA33319B50428AB09B65E2_FTranslucentLightingInjectPSCCCA088722FF1CDD2E95226DEA88C3E868FF7BC670CF5C264EEE993F300F770C1E5D8BD55181BC8A_TBasePassVSFCachedPointIndirectLightingPolicyD04A42A3D7B4A6D063A7A38C2B9ADF7F0EFD6279D1726533EF0C3E687EA7E3E99D89F6645873B5F6_TBasePassPSFCachedPointIndirectLightingPolicyA50322446B83A4AA2D12EFC7A6D5C9AEFA80435C233B673B73AD5C3DA45AB58558A2FEAF1AB5A7AA_FVelocityPSC89A3E8742CC125CAF8FEB3824D895F0E057EC90CC98E6311AC1581B96A09EEE8AE8F6960285B5A2_TBasePassPSFCachedVolumeIndirectLightingPolicyA50322446B83A4AA2D12EFC7A6D5C9AEFA80435C80D0A4694439F865D3CC508893BCA55969638F38_TShadowDepthVSVertexShadowDepth_PerspectiveCorrect566268C17842BE32F7F4196A64F1F860A951687BC004ABA017AA57991204B7B624FFD889C3B24A57_TBasePassPSFCachedVolumeIndirectLightingPolicySkylightA50322446B83A4AA2D12EFC7A6D5C9AEFA80435C588D69EC55B53A1F6EF1FDFE007D13A68C0DD945_TLightMapDensityPSFNoLightMapPolicyC84C3C8B1FA855658F9C0A2A371DDABD1F79452E0E6A1E8C16C0AF9964CF3FEFC1B82F1F3B567770_TLightMapDensityVSTLightMapPolicyLQC84C3C8B1FA855658F9C0A2A371DDABD1F79452E436509D3C31F9011DB1B52E8E02F2100F14082F9_TBasePassVSTLightMapPolicyHQD04A42A3D7B4A6D063A7A38C2B9ADF7F0EFD6279CE573C2FA544614368F38DB987E943642455C304_FLandscapePhysicalMaterialVS9BD56FDC1A69F5A3842C3E86AD24E497CDE01F1CDE0D5BCEA7EC56FCFAF6FE24C7902B1E6C1A2354_TBasePassPSFNoLightMapPolicySkylightA50322446B83A4AA2D12EFC7A6D5C9AEFA80435C3C0FD33120C8575A512698C01E1EBF84CB90BE73_TBasePassVSFCachedVolumeIndirectLightingPolicyD04A42A3D7B4A6D063A7A38C2B9ADF7F0EFD627952DA8047FE3873ACFEEB67FCFF3AF5DF1AA7C5C8_TShadowDepthPSPixelShadowDepth_OnePassPointLightF449D5DEDCF833608913E6CD8B760EAB37A055871C20FE0F6421C3566B37C59CBA77F6639400AC09_TShadowDepthVSVertexShadowDepth_PerspectiveCorrectPositionOnly566268C17842BE32F7F4196A64F1F860A951687B860900EDBECB877A088A2E4A829C4D0BA92DB982_TBasePassVSTDistanceFieldShadowsAndLightMapPolicyHQD04A42A3D7B4A6D063A7A38C2B9ADF7F0EFD627960D5E6FFDE96A687BE1C1A2ED9EDE815F8E41839_TShadowDepthVSVertexShadowDepth_OnePassPointLight566268C17842BE32F7F4196A64F1F860A951687B56E359529EA5F920092BA8DF37812C451EC3EEF6_TBasePassPSTLightMapPolicyLQA50322446B83A4AA2D12EFC7A6D5C9AEFA80435C94FC918ED25A4366478C0CE664DD0F431FB434A6_TLightMapDensityPSTLightMapPolicyLQC84C3C8B1FA855658F9C0A2A371DDABD1F79452E0B66239385DAE6F5050046365A9D116D80E52224_TBasePassVSTLightMapPolicyLQD04A42A3D7B4A6D063A7A38C2B9ADF7F0EFD6279BFC5C974DD65E6DA17A7D3C21BFBF250BA30283F_TLightMapDensityVSTLightMapPolicyHQC84C3C8B1FA855658F9C0A2A371DDABD1F79452EB0E82574BC7F5C377B8E738E24BDE3D732363B44_FDebugViewModePS56838088095D59EE5193ECF20E85FE62298C7B9EE177622259CDB9DC1140CF61335F5353997EC8B6_TBasePassPSTLightMapPolicyHQSkylightA50322446B83A4AA2D12EFC7A6D5C9AEFA80435C25C2A51F6B76462E73EA9720145CE5233C11211C_TDepthOnlyVS<false>24730E33B4CBAAD6CC8E99A19D1BC1E6B4CB0B0AACA14F90957AEBF5BC1C2C3E6DB6BC750BA01CCD_FVelocityVSC89A3E8742CC125CAF8FEB3824D895F0E057EC90C043BB9FD7164B6E8DBD4123FD00693BC9B4513E_FDebugViewModeVS3D41E5A6CFCAEA88797E908D01A0A213270F85AA809CB80A6A7260721600DBFAB6C1E0001BD9B8AE_TShadowDepthVSVertexShadowDepth_OnePassPointLightPositionOnly566268C17842BE32F7F4196A64F1F860A951687B6EB2AEF0350E0D6AC5867CF6F9990BDA65424641_TBasePassVSFNoLightMapPolicyD04A42A3D7B4A6D063A7A38C2B9ADF7F0EFD62792677AEB94C74F9DCEF44AB17F94D82839B020A23_DepthPosOnlyNoPixelPipeline77E78BED1A1AECF5E6A7B716F216702EBC4CCE9C_VelocityPipeline870119D18CF0465BE0070A38FCB3F092A61618D2_DepthNoPixelPipeline24730E33B4CBAAD6CC8E99A19D1BC1E6B4CB0B0A_FGPUSpriteVertexFactoryB023D948191B883949FF744AF068D58B6674E0495C5BE91DA01DC2B25B1018F3EDA7A6FC7D1D30AEB9CA513CCBA4F1E3AF7D9556DD0F2FF45E951E1A_FNiagaraRibbonVertexFactory02111BEB92300CA1083426DF3B5036FB866E6D3DA5C2BD7C8E1CB8C2C0438E13767AF67A0D5B5966DE03DD13CEAD2D60503F2AAC85D4762994EF4025A5C2BD7C8E1CB8C2C0438E13767AF67A0D5B5966A5C2BD7C8E1CB8C2C0438E13767AF67A0D5B5966_TGPUSkinAPEXClothVertexFactoryDefault78B6E71606342DB0718C0CB5514BFF039A3BFC1D594A4B2FCC58950587792A2CD41332131D3786E2_FParticleSpriteVertexFactory0B9848D46CEFCCD36BD972B3DCD50B8535368BABF99E1B0FB635933CEEAC41CF9441DF5EA4A994CA9DAE5A7C55936FD50BC3B20BD063C1832A4D4247_TGPUSkinVertexFactoryUnlimited78B6E71606342DB0718C0CB5514BFF039A3BFC1D180376A7171B50BD465E9983F32BCB5A07542FE7_FVectorFieldVisualizationVertexFactory29E6C71148328626051CD3685ED4463389FCC050CC854D8E74FEAEF90804D69AF6B78BD07A141ACC_FNiagaraMeshVertexFactoryABADC3FDA7FFF8E984F9BD6ABC7F9CC89BF514854B3A20E0CA93D5CA5A60C16EF2EB14EA073FC9571BD81B2CBA1F364F28A837532353718EB814537B4B3A20E0CA93D5CA5A60C16EF2EB14EA073FC9574B3A20E0CA93D5CA5A60C16EF2EB14EA073FC957_FParticleBeamTrailVertexFactory713DBD8F3CB30EBEE7F1075062B25AE25537E1D1378BBDDEC2CEAC35A309C357B38D702E7981D5D3_TGPUSkinVertexFactoryDefault78B6E71606342DB0718C0CB5514BFF039A3BFC1D180376A7171B50BD465E9983F32BCB5A07542FE7_TGPUSkinAPEXClothVertexFactoryUnlimited78B6E71606342DB0718C0CB5514BFF039A3BFC1D594A4B2FCC58950587792A2CD41332131D3786E2_FGeometryCollectionVertexFactoryF791AC6341FF97FC6CF0C8483241C9BC3B55570949D716CAD02F0AC031CC93ACB2AFCB9C42E7DC4149D716CAD02F0AC031CC93ACB2AFCB9C42E7DC4149D716CAD02F0AC031CC93ACB2AFCB9C42E7DC41_FLandscapeXYOffsetVertexFactory10E569238A1467FCD7FB548253D74CF0ABE0F4F8B1684FBEF19B946A8709F4309D7CC4E5FC6044ADEBA49461CECB1EA5D21E2BF8918B91C7C3994DCEB1684FBEF19B946A8709F4309D7CC4E5FC6044ADB1684FBEF19B946A8709F4309D7CC4E5FC6044AD_FMeshParticleVertexFactory083F8367142CEF5680A007B3BEFDF4AD3B6626EEF773920348F231C490A74B1A551F8CE3ABF04791_FInstancedStaticMeshVertexFactory3B3DFB1FEDE34A7A85FB5103E7AD47D9FB2DAB05A163AB24C1DAF4D0703BC40B6B0C866D318AC9F8A163AB24C1DAF4D0703BC40B6B0C866D318AC9F8A163AB24C1DAF4D0703BC40B6B0C866D318AC9F8A163AB24C1DAF4D0703BC40B6B0C866D318AC9F8_FSplineMeshVertexFactory3B3DFB1FEDE34A7A85FB5103E7AD47D9FB2DAB05A747D67BD07743C1BEA1DE549F682B82EB7B9965_FLocalVertexFactory3B3DFB1FEDE34A7A85FB5103E7AD47D9FB2DAB05AC1A437FDC42E3432CC66409573A167E09487E70AC1A437FDC42E3432CC66409573A167E09487E70AC1A437FDC42E3432CC66409573A167E09487E70_FLandscapeVertexFactory10E569238A1467FCD7FB548253D74CF0ABE0F4F8B1684FBEF19B946A8709F4309D7CC4E5FC6044ADEBA49461CECB1EA5D21E2BF8918B91C7C3994DCEB1684FBEF19B946A8709F4309D7CC4E5FC6044ADB1684FBEF19B946A8709F4309D7CC4E5FC6044AD_FNiagaraSpriteVertexFactory983CF9980B73A474E8D7D8E01013CC0E6E16DAAE5957CFEE095AEFFBA7F83F09F020F15CF6555718EFF166204144512228FF7A163011544EEF3FD2265957CFEE095AEFFBA7F83F09F020F15CF65557185957CFEE095AEFFBA7F83F09F020F15CF6555718_FGeometryCacheVertexVertexFactory921F6B033EF261C9D21AB065EC0B6C351583BCAA76143182082C57C6F98756E7AE927ED26DD4479A76143182082C57C6F98756E7AE927ED26DD4479A_FLandscapeFixedGridVertexFactory10E569238A1467FCD7FB548253D74CF0ABE0F4F83F5F45F5620EF6411E27211E3D675CEA50B38DFBEBA49461CECB1EA5D21E2BF8918B91C7C3994DCE3F5F45F5620EF6411E27211E3D675CEA50B38DFB3F5F45F5620EF6411E27211E3D675CEA50B38DFB254810141414444414441444141414141444447401010101010131454444143314401310102044441615121414240444424141413131014344447443424144444444404444444444444444341414141424044444444444444442434141415101010110131313331213333434141423141342044444141413131343041413101015101010103561616135343434146461616161616146121316161606434343434441444444445151510101011310105361616161210004040404040404040404040404040434343434343434444434343434040404040404043434343404040404444424244444444344444424241412141444444424141414341414141414141414131313131314443444444444141414141414141414141414343434444444444444344404441414141444141414141414341414144414141414444414141414141334144244444414141432341414141413141414142412343424143434341434141444141413131313432444141412441413131344443414141212124212131314442122226141142210121212124244444444440414151015101530434101331414600144444451011015151515161616161610101010101505242131616161616111260101117044313131413143101410101010101015101010101030445101101010101010101010101010101010101010106001404044414040421213131344141010101010101010131010002431313141616161101016164642141313131212121212121212141444444444441402444444212121212121212121212121213121212121212121212121412121212121212121214344314110131313131616161616161616023144444444434144414141414242212121212121212121213121212121212121212121212121212121444442424243434341414441414141414444444444444444214421101313131313131616161606010121010101015101210140444444043424044424141315004444444444443434101313133214030404043414443414331443341433143314341434143314331433142214143314441441210431413141015101010146444444044464444444444044401415101510151015000101010101010101010101010110000444140404141210101000010101010101014444424201404444444444444444444444444444444444444444444444444444444444444444444444444404444444444444434144414141414342101313131212132322222212101010101000010101010144444242412101010101510151014101015101010101004444441415151040404043410004040404040404040404040404040434343434343434444434343434040404040404043434343404040404444424244444444344444424241412141444444424141414341414141414141414131313131314443444444444141414141414141414141414343434444444444444344404441414141444141414141414341414144414141414444414141414141334144244444414141432341414141413141414142412343424143434341434141444141413131313432444141412441413131344443414141212124212131314141010151515151515151515151010101010101010101515151515101510151015101510151010101010101015101616161616151015101510151015101510151013131515151510151010151016461414151010161617161636340431313131313131314422223141414101010101010000110000001300000013000000130000001300000013000000130000000C00000013000000130000000D00000008000000140000000F00000010000000080000000900000008000000230000001000000010000000090000000800000008000000100000001000000010000000100000000800000008000000080000001000000010000000CE00000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000010000000120000001000000008000000080000000800000014000000140000001300000008000000100000000800000008000000080000000800000008000000080000001300000009000000140000000E00000013000000130000001300000013000000130000001300000008000000100000000900000008000000090000000800000008000000130000000900000008000000090000000800000009000000080000000C00000009000000080000000900000009000000090000000900000009000000080000000800000008000000080000000800000013000000100000001000000010000000130000001000000010000000100000001000000009000000090000000900000010000000100000001000000010000000080000001A00000014000000290000000D000000440000000B0000000B00000013000000130000000900000009000000090000001400000008000000090000000D0000000C00000010000000080000000800000028000000100000001000000010000000100000000900000008000000100000001000000010000000100000001000000009000000080000000800000008000000080000000D00000009000000090000000900000009000000090000000900000009000000090000000900000009000000090000000C000000080000000C00000013000000100000001000000010000000100000001000000010000000100000000D0000000C00000009000000080000000900000008000000090000000C0000000800000013000000260000000F000000110000000900000009000000090000000900000009000000100000001B0000001300000013000000130000001300000013000000090000000800000009000000080000000800000008000000140000001400000008000000090000000900000008000000080000001000000008000000080000001000000010000000290100001000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000008000000080000000800000008000000080000000800000008000000080000000800000008000000080000000800000008000000080000000800000008000000080000000800000008000000080000000800000008000000080000000800000008000000080000000800000008000000080000000800000008000000080000000800000008000000080000000800000008000000140000001000000010000000100000001000000009000000433AFC833894B7681A1D3DDBA35F7F5A9509A899000000000000000000000000000000000000000054BDFD528AA46A4E9413E044DCAC9A8F37A07E9D_101_101_4;
+[2026.01.26-10.15.13:323][  0]LogMeshReduction: Using QuadricMeshReduction for automatic static mesh reduction
+[2026.01.26-10.15.13:323][  0]LogMeshReduction: Using SimplygonMeshReduction for automatic skeletal mesh reduction
+[2026.01.26-10.15.13:323][  0]LogMeshReduction: Using ProxyLODMeshReduction for automatic mesh merging
+[2026.01.26-10.15.13:323][  0]LogMeshReduction: No distributed automatic mesh merging module available
+[2026.01.26-10.15.13:323][  0]LogMeshMerging: No distributed automatic mesh merging module available
+[2026.01.26-10.15.13:596][  0]LogNetVersion: AI_Avatar 1.0.0, NetCL: 23058290, EngineNetVer: 30, GameNetVer: 0 (Checksum: 33584665)
+[2026.01.26-10.15.14:214][  0]LogUObjectArray: 20936 objects as part of root set at end of initial load.
+[2026.01.26-10.15.14:214][  0]LogUObjectAllocator: 5786384 out of 0 bytes used by permanent object pool.
+[2026.01.26-10.15.14:214][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2026.01.26-10.15.14:251][  0]LogSlate: Border
+[2026.01.26-10.15.14:252][  0]LogSlate: BreadcrumbButton
+[2026.01.26-10.15.14:252][  0]LogSlate: Brushes.Title
+[2026.01.26-10.15.14:252][  0]LogSlate: Default
+[2026.01.26-10.15.14:252][  0]LogSlate: Icons.Save
+[2026.01.26-10.15.14:252][  0]LogSlate: Icons.Toolbar.Settings
+[2026.01.26-10.15.14:252][  0]LogSlate: ListView
+[2026.01.26-10.15.14:252][  0]LogSlate: SoftwareCursor_CardinalCross
+[2026.01.26-10.15.14:252][  0]LogSlate: SoftwareCursor_Grab
+[2026.01.26-10.15.14:252][  0]LogSlate: TableView.DarkRow
+[2026.01.26-10.15.14:252][  0]LogSlate: TableView.Row
+[2026.01.26-10.15.14:252][  0]LogSlate: TreeView
+[2026.01.26-10.15.14:377][  0]LogTurnkeySupport: Completed device detection: Code = 0
+[2026.01.26-10.15.14:461][  0]LogTurnkeySupport: Turnkey Device: Win64@LAPTOP-UHG14FR1: (Name=LAPTOP-UHG14FR1, Type=Computer, Status=Valid, , Flags="Device_InstallSoftwareValid")
+[2026.01.26-10.15.14:718][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.01.26-10.15.14:907][  0]LogAudio: Display: Registering Engine Module Parameter Interfaces...
+[2026.01.26-10.15.14:930][  0]LogMetasoundEngine: MetaSound Engine Initialized
+[2026.01.26-10.15.14:990][  0]LogTcpMessaging: Initializing TcpMessaging bridge
+[2026.01.26-10.15.14:995][  0]LogUdpMessaging: Initializing bridge on interface 0.0.0.0:0 to multicast group 230.0.0.1:6666.
+[2026.01.26-10.15.15:001][  0]LogUdpMessaging: Display: Added local interface '192.168.32.67' to multicast group '230.0.0.1:6666'
+[2026.01.26-10.15.15:058][  0]LogNiagaraDebuggerClient: Niagara Debugger Client Initialized | Session: E0BFFCA346E282F65A56418A7E6844EB | Instance: 26ABC2514DBBE6C2CC0CCE818C56D110 (LAPTOP-UHG14FR1-33712).
+[2026.01.26-10.15.15:308][  0]LogPython: Using Python 3.9.7
+[2026.01.26-10.15.16:456][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2026.01.26-10.15.16:481][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.01.26-10.15.16:481][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.01.26-10.15.16:703][  0]SourceControl: Source control is disabled
+[2026.01.26-10.15.16:707][  0]SourceControl: Source control is disabled
+[2026.01.26-10.15.16:729][  0]SourceControl: Source control is disabled
+[2026.01.26-10.15.16:736][  0]LogUProjectInfo: Found projects:
+[2026.01.26-10.15.16:981][  0]LogOpenImageDenoise: OIDN starting up
+[2026.01.26-10.15.17:228][  0]LogCollectionManager: Loaded 0 collections in 0.002283 seconds
+[2026.01.26-10.15.17:231][  0]LogFileCache: Scanning file cache for directory 'C:/Solid-Principle/AI-Avatar/AI_Avatar/Saved/Collections/' took 0.00s
+[2026.01.26-10.15.17:232][  0]LogFileCache: Scanning file cache for directory 'C:/Solid-Principle/AI-Avatar/AI_Avatar/Content/Developers/Jude/Collections/' took 0.00s
+[2026.01.26-10.15.17:234][  0]LogFileCache: Scanning file cache for directory 'C:/Solid-Principle/AI-Avatar/AI_Avatar/Content/Collections/' took 0.00s
+[2026.01.26-10.15.17:762][  0]LogEngine: Initializing Engine...
+[2026.01.26-10.15.17:775][  0]LogStylusInput: Initializing StylusInput subsystem.
+[2026.01.26-10.15.17:778][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.001 s
+[2026.01.26-10.15.17:780][  0]LogMaterial: Display: Missing cached shadermap for WireframeMaterial in PCD3D_SM5, Default, SM5 (DDC key hash: 3EBBA9C1D99FF1420A4532A1C1BF6EDDE9CF456E), compiling. Is special engine material.
+[2026.01.26-10.15.17:784][  0]LogMaterial: Display: Missing cached shadermap for LevelColorationLitMaterial in PCD3D_SM5, Default, SM5 (DDC key hash: 35ACCBA4A2AED72B7AA79EC5CC8505989531176B), compiling. Is special engine material.
+[2026.01.26-10.15.17:789][  0]LogMaterial: Display: Missing cached shadermap for LevelColorationUnlitMaterial in PCD3D_SM5, Default, SM5 (DDC key hash: 9DA80E36E7BBD43B13F174492C86DDA524198C30), compiling. Is special engine material.
+[2026.01.26-10.15.17:793][  0]LogMaterial: Display: Missing cached shadermap for MAT_LevelColorationLitLightmapUV in PCD3D_SM5, Default, SM5 (DDC key hash: F4EBDEFC17237757BF4BA752C904759B0D3C3881), compiling. Is special engine material.
+[2026.01.26-10.15.17:798][  0]LogMaterial: Display: Missing cached shadermap for ShadedLevelColorationLitMaterial in PCD3D_SM5, Default, SM5 (DDC key hash: 3DB97407F6D5AB9328029672B412CF8251EF33BF), compiling. Is special engine material.
+[2026.01.26-10.15.17:801][  0]LogMaterial: Display: Missing cached shadermap for ShadedLevelColorationUnlitMateri in PCD3D_SM5, Default, SM5 (DDC key hash: 6637A84CD66AD4FD54EDB061A52BA287BE707AE1), compiling. Is special engine material.
+[2026.01.26-10.15.17:926][  0]LogInit: Initializing FReadOnlyCVARCache
+[2026.01.26-10.15.17:946][  0]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.01.26-10.15.17:972][  0]LogAIModule: Creating AISystem for world Untitled
+[2026.01.26-10.15.17:973][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2026.01.26-10.15.17:973][  0]LogInit: Texture streaming: Enabled
+[2026.01.26-10.15.18:003][  0]LogAnalytics: Display: [UEEditor.Rocket.Release] APIServer = https://datarouter.ol.epicgames.com/. AppVersion = 5.1.1-23901901+++UE5+Release-5.1
+[2026.01.26-10.15.18:014][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2026.01.26-10.15.18:035][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2026.01.26-10.15.18:036][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2026.01.26-10.15.18:039][  0]LogAudio: Display: AudioInfo: 'BINKA' Registered
+[2026.01.26-10.15.18:041][  0]LogAudio: Display: AudioInfo: 'PCM' Registered
+[2026.01.26-10.15.18:041][  0]LogAudio: Display: AudioInfo: 'ADPCM' Registered
+[2026.01.26-10.15.18:041][  0]LogAudio: Display: AudioInfo: 'OGG' Registered
+[2026.01.26-10.15.18:041][  0]LogAudio: Display: AudioInfo: 'OPUS' Registered
+[2026.01.26-10.15.18:041][  0]LogAudio: Display: Audio Device Manager Initialized
+[2026.01.26-10.15.18:041][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2026.01.26-10.15.18:041][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.01.26-10.15.18:041][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.01.26-10.15.18:041][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.01.26-10.15.18:041][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.01.26-10.15.18:041][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.01.26-10.15.18:041][  0]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2026.01.26-10.15.18:041][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.01.26-10.15.18:041][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.01.26-10.15.18:042][  0]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.01.26-10.15.18:042][  0]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.01.26-10.15.18:042][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.01.26-10.15.18:050][  0]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.01.26-10.15.18:194][  0]LogAudioMixer: Display: Using Audio Hardware Device Speakers (2- Realtek(R) Audio)
+[2026.01.26-10.15.18:196][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.01.26-10.15.18:200][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.01.26-10.15.18:200][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.01.26-10.15.18:201][  0]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=1
+[2026.01.26-10.15.18:201][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=1
+[2026.01.26-10.15.18:203][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=1
+[2026.01.26-10.15.18:203][  0]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=1
+[2026.01.26-10.15.18:203][  0]LogInit: FAudioDevice initialized.
+[2026.01.26-10.15.18:203][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2026.01.26-10.15.18:223][  0]LogCsvProfiler: Display: Metadata set : largeworldcoordinates="1"
+[2026.01.26-10.15.18:231][  0]LogLiveCoding: Display: Starting LiveCoding
+[2026.01.26-10.15.18:231][  0]LogLiveCoding: Display: LiveCodingConsole Arguments: UnrealEditor Win64 Development
+[2026.01.26-10.15.18:234][  0]LogLiveCoding: Display: First instance in process group "UE_AI_Avatar_0x2823ec1f", spawning console
+[2026.01.26-10.15.18:246][  0]LogLiveCoding: Display: Waiting for server
+[2026.01.26-10.15.18:968][  0]LogLiveCoding: Display: Successfully initialized, removing startup thread
+[2026.01.26-10.15.19:017][  0]LogInit: Transaction tracking system initialized
+[2026.01.26-10.15.19:061][  0]LogSourceControl: Display: Uncontrolled Changelist persistency file loaded ../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/SourceControl/UncontrolledChangelists.json
+[2026.01.26-10.15.19:061][  0]LogSourceControl: Uncontrolled asset enumeration started...
+[2026.01.26-10.15.19:068][  0]LogSourceControl: Uncontrolled asset enumeration finished in 0.007706 seconds (Found 115 uncontrolled assets)
+[2026.01.26-10.15.19:113][  0]BlueprintLog: New page: Editor Load
+[2026.01.26-10.15.19:311][  0]LocalizationService: Localization service is disabled
+[2026.01.26-10.15.19:354][  0]TimingProfiler: Initialize
+[2026.01.26-10.15.19:354][  0]TimingProfiler: OnSessionChanged
+[2026.01.26-10.15.19:354][  0]LoadingProfiler: Initialize
+[2026.01.26-10.15.19:355][  0]LoadingProfiler: OnSessionChanged
+[2026.01.26-10.15.19:355][  0]NetworkingProfiler: Initialize
+[2026.01.26-10.15.19:355][  0]NetworkingProfiler: OnSessionChanged
+[2026.01.26-10.15.19:355][  0]MemoryProfiler: Initialize
+[2026.01.26-10.15.19:355][  0]MemoryProfiler: OnSessionChanged
+[2026.01.26-10.15.19:733][  0]LogFileCache: Scanning file cache for directory 'C:/Solid-Principle/AI-Avatar/AI_Avatar/Content/' took 0.02s
+[2026.01.26-10.15.19:845][  0]LogEditorDomain: Display: Class /Script/AnimationData.AnimationSequencerDataModel is imported by a package but does not exist in memory. EditorDomain keys for packages using it will be invalid if it still exists.
+	To clear this message, resave packages that use the deleted class, or load its module earlier than the packages that use it are referenced.
+[2026.01.26-10.15.19:957][  0]LogLevelSequenceEditor: LevelSequenceEditor subsystem initialized.
+[2026.01.26-10.15.20:143][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2026.01.26-10.15.20:146][  0]SourceControl: Source control is disabled
+[2026.01.26-10.15.20:146][  0]LogUnrealEdMisc: Loading editor; pre map load, took 13.594
+[2026.01.26-10.15.20:146][  0]Cmd: MAP LOAD FILE="../../../Engine/Content/Maps/Templates/OpenWorld.umap" TEMPLATE=1 SHOWPROGRESS=1 FEATURELEVEL=3
+[2026.01.26-10.15.20:147][  0]LightingResults: New page: Lighting Build
+[2026.01.26-10.15.20:153][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2026.01.26-10.15.20:153][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.26-10.15.20:153][  0]MapCheck: New page: Map Check
+[2026.01.26-10.15.20:153][  0]LightingResults: New page: Lighting Build
+[2026.01.26-10.15.20:163][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.01.26-10.15.20:166][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.82ms
+[2026.01.26-10.15.20:176][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled_1'.
+[2026.01.26-10.15.20:177][  0]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.01.26-10.15.20:177][  0]LogAIModule: Creating AISystem for world Untitled_1
+[2026.01.26-10.15.20:177][  0]LogWorldPartition: ULevel::OnLevelLoaded(Untitled_1)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, bIsValidLevelInstance=0, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=0)
+[2026.01.26-10.15.20:178][  0]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.01.26-10.15.20:178][  0]LogWorldPartition: UWorldPartition::Initialize(Asset=Untitled_1, IsEditor=1, bPIEWorldTravel=0 IsGame=0, IsCooking=0)
+[2026.01.26-10.15.21:067][  0]LogContentBundle: [Container: Untitled_1] Creating new contrainer.
+[2026.01.26-10.15.21:067][  0]LogWorldPartition: Display: WorldPartition initialize took 890 ms
+[2026.01.26-10.15.21:726][  0]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.01.26-10.15.21:914][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.68ms
+[2026.01.26-10.15.21:914][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.01.26-10.15.21:931][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 17,476ms to complete.
+[2026.01.26-10.15.21:931][  0]LogFileHelpers: Loading map 'OpenWorld' took 1.785
+[2026.01.26-10.15.21:949][  0]LogUnrealEdMisc: Total Editor Startup Time, took 15.397
+[2026.01.26-10.15.21:949][  0]LogShaderCompilers: Display: ================================================
+[2026.01.26-10.15.21:949][  0]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.01.26-10.15.21:949][  0]LogShaderCompilers: Display: Total job queries 0, among them cache hits 0 (0.00%)
+[2026.01.26-10.15.21:949][  0]LogShaderCompilers: Display: Tracking 0 distinct input hashes that result in 0 distinct outputs (0.00%)
+[2026.01.26-10.15.21:949][  0]LogShaderCompilers: Display: RAM used: 0.00 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.00%
+[2026.01.26-10.15.21:949][  0]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.01.26-10.15.21:949][  0]LogShaderCompilers: Display: Shaders Compiled: 0
+[2026.01.26-10.15.21:949][  0]LogShaderCompilers: Display: Jobs assigned 0, completed 0 (0.00%)
+[2026.01.26-10.15.21:949][  0]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 0.00 s
+[2026.01.26-10.15.21:949][  0]LogShaderCompilers: Display: ================================================
+[2026.01.26-10.15.22:103][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.26-10.15.22:114][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.26-10.15.22:127][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.26-10.15.22:139][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.26-10.15.22:228][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.1/FeaturePacks/StarterContent.upack', mount point: 'root:/'
+[2026.01.26-10.15.22:234][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.1/FeaturePacks/TP_FirstPerson.upack', mount point: 'root:/'
+[2026.01.26-10.15.22:236][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.1/FeaturePacks/TP_FirstPersonBP.upack', mount point: 'root:/'
+[2026.01.26-10.15.22:238][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.1/FeaturePacks/TP_HandheldARBP.upack', mount point: 'root:/'
+[2026.01.26-10.15.22:240][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.1/FeaturePacks/TP_ThirdPerson.upack', mount point: 'root:/'
+[2026.01.26-10.15.22:243][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.1/FeaturePacks/TP_ThirdPersonBP.upack', mount point: 'root:/'
+[2026.01.26-10.15.22:244][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.1/FeaturePacks/TP_TopDown.upack', mount point: 'root:/'
+[2026.01.26-10.15.22:246][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.1/FeaturePacks/TP_TopDownBP.upack', mount point: 'root:/'
+[2026.01.26-10.15.22:247][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.1/FeaturePacks/TP_VehicleAdvBP.upack', mount point: 'root:/'
+[2026.01.26-10.15.22:248][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.1/FeaturePacks/TP_VirtualRealityBP.upack', mount point: 'root:/'
+[2026.01.26-10.15.22:556][  0]LogSlate: Took 0.000831 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2026.01.26-10.15.22:560][  0]LogSlate: Took 0.000690 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2026.01.26-10.15.22:563][  0]LogSlate: Took 0.000902 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansMono.ttf' (77K)
+[2026.01.26-10.15.22:599][  0]LogViewport: Scene viewport resized to 1526x894, mode Windowed.
+[2026.01.26-10.15.22:664][  0]LogSlate: Took 0.000721 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2026.01.26-10.15.23:378][  0]LogStall: Startup...
+[2026.01.26-10.15.23:381][  0]LogStall: Startup complete.
+[2026.01.26-10.15.23:395][  0]LogLoad: (Engine Initialization) Total time: 16.84 seconds
+[2026.01.26-10.15.23:395][  0]LogLoad: (Engine Initialization) Total Blueprint compile time: 0.00 seconds
+[2026.01.26-10.15.23:675][  0]LogAssetRegistry: Asset discovery search completed in 11.5519 seconds
+[2026.01.26-10.15.23:683][  0]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000006 seconds (updated 0 objects)
+[2026.01.26-10.15.23:686][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2026.01.26-10.15.49:007][105]LogSlate: Window 'Plugins' being destroyed
+[2026.01.26-10.15.49:186][105]LogSlate: Window 'Plugins' being destroyed
+[2026.01.26-10.15.49:186][105]LogDirectoryWatcher: A directory notification for '../../../Engine/Plugins/' was aborted.
+[2026.01.26-10.16.15:792][297]LogSlate: Took 0.000726 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2026.01.26-10.16.32:385][421]LogUObjectHash: Compacting FUObjectHashTables data took   1.30ms
+[2026.01.26-10.16.32:868][421]LogAssetEditorSubsystem: Opening Asset editor for World /Game/FirstPerson/Maps/FirstPersonMap.FirstPersonMap
+[2026.01.26-10.16.32:868][421]Cmd: MAP LOAD FILE="../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/FirstPerson/Maps/FirstPersonMap.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=3
+[2026.01.26-10.16.32:868][421]LightingResults: New page: Lighting Build
+[2026.01.26-10.16.32:868][421]LoadErrors: New page: Loading map: FirstPersonMap.umap
+[2026.01.26-10.16.32:926][421]LogWorld: UWorld::CleanupWorld for Untitled_1, bSessionEnded=true, bCleanupResources=true
+[2026.01.26-10.16.32:926][421]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.26-10.16.32:927][421]LogContentBundle: [Container: Untitled_1] Deleting container.
+[2026.01.26-10.16.32:927][421]MapCheck: New page: Map Check
+[2026.01.26-10.16.32:927][421]LightingResults: New page: Lighting Build
+[2026.01.26-10.16.32:935][421]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.01.26-10.16.32:950][421]LogUObjectHash: Compacting FUObjectHashTables data took   0.71ms
+[2026.01.26-10.16.32:958][421]LogWorld: UWorld::CleanupWorld for FirstPersonMap, bSessionEnded=true, bCleanupResources=true
+[2026.01.26-10.16.32:958][421]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.26-10.16.32:968][421]LogUObjectHash: Compacting FUObjectHashTables data took   0.57ms
+[2026.01.26-10.16.32:976][421]LogUObjectHash: Compacting FUObjectHashTables data took   0.61ms
+[2026.01.26-10.16.32:985][421]LogAudio: Display: Audio Device (ID: 1) registered with world 'FirstPersonMap'.
+[2026.01.26-10.16.32:985][421]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.01.26-10.16.32:985][421]LogAIModule: Creating AISystem for world FirstPersonMap
+[2026.01.26-10.16.32:985][421]LogWorldPartition: ULevel::OnLevelLoaded(FirstPersonMap)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, bIsValidLevelInstance=0, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=0)
+[2026.01.26-10.16.32:985][421]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.01.26-10.16.32:985][421]LogWorldPartition: UWorldPartition::Initialize(Asset=FirstPersonMap, IsEditor=1, bPIEWorldTravel=0 IsGame=0, IsCooking=0)
+[2026.01.26-10.16.33:136][421]LogContentBundle: [Container: FirstPersonMap] Creating new contrainer.
+[2026.01.26-10.16.33:136][421]LogWorldPartition: Display: WorldPartition initialize took 150 ms (total: 1.04 sec)
+[2026.01.26-10.16.33:168][421]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.01.26-10.16.33:193][421]LogUObjectHash: Compacting FUObjectHashTables data took   0.64ms
+[2026.01.26-10.16.33:199][421]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.01.26-10.16.33:199][421]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0,323ms to complete.
+[2026.01.26-10.16.33:199][421]LogFileHelpers: Loading map 'FirstPersonMap' took 0.331
+[2026.01.26-10.17.08:983][905]LogSlate: Window 'Save Level As' being destroyed
+[2026.01.26-10.17.09:123][905]LogUObjectHash: Compacting FUObjectHashTables data took   0.56ms
+[2026.01.26-10.17.09:151][905]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.01.26-10.17.09:168][905]Message dialog closed, result: Ok, title: Unable to Check Out From Source Control!, text: The following assets could not be successfully checked out from source control:
+/Game/__ExternalActors__/FirstPersonMap/D/0W/E1FKEGVKGOLM7HGLQPCIPO
+/Game/__ExternalActors__/FirstPersonMap/0/0M/LYKU8MRWM4BO3O1FDZBG2U
+/Game/__ExternalActors__/FirstPersonMap/0/7P/QZX5AESKLO855EVPT5JU20
+/Game/__ExternalActors__/FirstPersonMap/0/CL/381LM03PFI8AF9NED1SEV2
+/Game/__ExternalActors__/FirstPersonMap/0/GO/I8WEFD3RY9V3NVQLSU6QM4
+/Game/__ExternalActors__/FirstPersonMap/0/NB/NWWEVRQSGT6ARVZ8HQLCM9
+/Game/__ExternalActors__/FirstPersonMap/0/WB/V4ALNTJYOVWM8BU452CKV5
+/Game/__ExternalActors__/FirstPersonMap/1/2J/R4MRTH8FEAO7ML1BCJFIZ2
+/Game/__ExternalActors__/FirstPersonMap/1/63/MG6FOV6QQX2CAZCGF7O9MM
+/Game/__ExternalActors__/FirstPersonMap/1/JT/XIHYQ8ZTVL6F9GCUZX1AQ2
+/Game/__ExternalActors__/FirstPersonMap/1/OD/YPSPM063O6XAJVKSDHY2JX
+/Game/__ExternalActors__/FirstPersonMap/1/QL/31H7DJTVWEX04CCMX5U1SN
+/Game/__ExternalActors__/FirstPersonMap/1/RN/55P1SMQLAF7OK6300D5I8N
+/Game/__ExternalActors__/FirstPersonMap/3/0O/4IRR0TBO7VGKMMYSZRQTB1
+/Game/__ExternalActors__/FirstPersonMap/3/AI/0XWE3RNM2XQC0ST1KXG02O
+/Game/__ExternalActors__/FirstPersonMap/3/C8/Z38FT77DKZLKDXTQ7PZNM4
+/Game/__ExternalActors__/FirstPersonMap/3/CP/XRLOR3HVYVHJA3N9PKGXZH
+/Game/__ExternalActors__/FirstPersonMap/3/YY/ZEL6NJUQJU43LAD9X3NXTT
+/Game/__ExternalActors__/FirstPersonMap/4/CR/SRVPLA8UNZ8XIIP0E036DI
+/Game/__ExternalActors__/FirstPersonMap/4/G2/DXY1ROMU8NVTUPH999VNGV
+/Game/__ExternalActors__/FirstPersonMap/4/PT/ZXUQMNLL9GZ2UNQ5D0R4A4
+/Game/__ExternalActors__/FirstPersonMap/5/80/QQN0UFFAA797E1UT4IMD29
+/Game/__ExternalActors__/FirstPersonMap/5/8C/EAHCBN229IT8APJO305AH5
+/Game/__ExternalActors__/FirstPersonMap/5/DI/1JZHHCOBVQ2F5XRUWSES1X
+/Game/__ExternalActors__/FirstPersonMap/6/0Z/5RQIHCZ9W3UXRGL4LTLQAK
+/Game/__ExternalActors__/FirstPersonMap/6/7Z/7EHFAZ5HVWXAWQ04QO5TH0
+/Game/__ExternalActors__/FirstPersonMap/6/AJ/2XZ3RUK0LFB63FVNQE7P5R
+/Game/__ExternalActors__/FirstPersonMap/6/HC/FI3CQDKJY4J00D2B21FYQZ
+/Game/__ExternalActors__/FirstPersonMap/7/5X/6EW8RE9VA2GGHRWK614FCI
+/Game/__ExternalActors__/FirstPersonMap/7/DF/1GID8P6B00XRWKYCXU7HT1
+/Game/__ExternalActors__/FirstPersonMap/7/GI/GZM47KS5FPIQH5TLSYC1ME
+/Game/__ExternalActors__/FirstPersonMap/7/L5/1ZJ54FMA0DAL3I2Q8RFAIB
+/Game/__ExternalActors__/FirstPersonMap/7/WS/X084A70TPBKFLJDCV2U5PN
+/Game/__ExternalActors__/FirstPersonMap/8/3M/4ATOKH0ZGPCVBS85MPKAXK
+/Game/__ExternalActors__/FirstPersonMap/8/80/RCXALNT3NG94XMV0V6D4XE
+/Game/__ExternalActors__/FirstPersonMap/8/CF/ZNIOCRD90Z70MMV9NMW778
+/Game/__ExternalActors__/FirstPersonMap/8/CW/6HT16P8P5RAXNJG3EVYWE9
+/Game/__ExternalActors__/FirstPersonMap/8/SZ/D1AHM62WL9TXSNPYQDXQMZ
+/Game/__ExternalActors__/FirstPersonMap/8/Y4/KY9ZXT77SAVGWBRTNCFCSC
+/Game/__ExternalActors__/FirstPersonMap/8/Z7/W1SXRCM1KAKBJOIZDLHZ47
+/Game/__ExternalActors__/FirstPersonMap/9/6K/53TOYTOLDEUBMS5SLUFP3V
+/Game/__ExternalActors__/FirstPersonMap/9/JW/IY5R6I5N0YWU9LYWKXFXH9
+/Game/__ExternalActors__/FirstPersonMap/9/OJ/9MHHMH0XHVZ04YDZ7NPC32
+/Game/__ExternalActors__/FirstPersonMap/9/Q2/TOKV0KMMZ7RIQ78R0UEDQL
+/Game/__ExternalActors__/FirstPersonMap/9/VP/FVTPO8KZ0WPMCSQLVJE6O9
+/Game/__ExternalActors__/FirstPersonMap/A/2W/U0XT0R08XQA6C15NK8ILFA
+/Game/__ExternalActors__/FirstPersonMap/A/91/64ROQWZ22CQVFJMU4XABML
+/Game/__ExternalActors__/FirstPersonMap/A/RJ/Z7CLKO8GGJ7RXH5PUAF4T4
+/Game/__ExternalActors__/FirstPersonMap/A/XJ/HL558UUAGCS9HVVOI0S7PX
+/Game/__ExternalActors__/FirstPersonMap/B/51/6JKB4DNGJP09QUHY23FHRV
+/Game/__ExternalActors__/FirstPersonMap/B/DD/654T6CAPVSXAN1LXEX71EI
+/Game/__ExternalActors__/FirstPersonMap/B/EF/G3O7YJR3QU51OHQGRYB635
+/Game/__ExternalActors__/FirstPersonMap/B/YQ/KT6JL4FVCNJJ9VFOCSF32J
+/Game/__ExternalActors__/FirstPersonMap/C/P8/0GJ9TLQE2YKOIFZ6YHG33H
+/Game/__ExternalActors__/FirstPersonMap/C/VO/VMN4G7K3NKKV6F8HTPHHDB
+/Game/__ExternalActors__/FirstPersonMap/C/ZU/PDQ0AB8RLNMVID876FD49G
+/Game/__ExternalActors__/FirstPersonMap/E/MX/R1GV431P5FDO08OFULRA01
+/Game/__ExternalActors__/FirstPersonMap/E/UE/YUZ9741T50O1SYRX90OB0S
+/Game/__ExternalActors__/FirstPersonMap/F/2F/0SPQG8P507LI9VUAFG20OA
+/Game/__ExternalObjects__/FirstPersonMap/3/9Y/O1HBCAIOGYKE5W89K0N3EC
+/Game/__ExternalObjects__/FirstPersonMap/6/2R/TKXMGQLWGTB6FEH6EYY7NK
+/Game/__ExternalObjects__/FirstPersonMap/7/ZX/JUGNISA5MV8V8FE530PDPQ
+/Game/__ExternalObjects__/FirstPersonMap/8/9P/KRNGZ1PU2Y3ACDDE2D2XC5
+/Game/__ExternalObjects__/FirstPersonMap/A/JH/8TTAOMHN06NOHWGDJXKH1N
+/Game/__ExternalObjects__/FirstPersonMap/D/PH/WQFJJGR81PTWACYGUC1CP5
+/Game/__ExternalObjects__/FirstPersonMap/E/2M/ESWAVQBPX1XK2OH2YGVZCM
+/Game/__ExternalObjects__/FirstPersonMap/E/ZB/64YLC9YROSMO90SC5KR0PE
+[2026.01.26-10.17.09:169][905]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.01.26-10.17.09:175][905]LogPackageLocalizationCache: Processed 44 localized package path(s) for 1 prioritized culture(s) in 0.005560 seconds
+[2026.01.26-10.17.09:176][905]LogSerialization: UsePackageTrailer: 'true'
+[2026.01.26-10.17.09:177][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/D/0W/E1FKEGVKGOLM7HGLQPCIPO
+[2026.01.26-10.17.09:177][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/E1FKEGVKGOLM7HGLQPCIPOB541828946CF0EC8F5875B82043D3863.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/D/0W/E1FKEGVKGOLM7HGLQPCIPO.uasset'
+[2026.01.26-10.17.09:180][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/0/0M/LYKU8MRWM4BO3O1FDZBG2U
+[2026.01.26-10.17.09:180][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/LYKU8MRWM4BO3O1FDZBG2U4798281647044822A3422DB631E4A3AD.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/0/0M/LYKU8MRWM4BO3O1FDZBG2U.uasset'
+[2026.01.26-10.17.09:184][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/0/7P/QZX5AESKLO855EVPT5JU20
+[2026.01.26-10.17.09:184][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/QZX5AESKLO855EVPT5JU202775964343B4F51DF79FCD9EC8B19885.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/0/7P/QZX5AESKLO855EVPT5JU20.uasset'
+[2026.01.26-10.17.09:187][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/0/CL/381LM03PFI8AF9NED1SEV2
+[2026.01.26-10.17.09:187][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/381LM03PFI8AF9NED1SEV2213141CC428F7EBBD6C354924AEBB42E.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/0/CL/381LM03PFI8AF9NED1SEV2.uasset'
+[2026.01.26-10.17.09:190][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/0/GO/I8WEFD3RY9V3NVQLSU6QM4
+[2026.01.26-10.17.09:191][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/I8WEFD3RY9V3NVQLSU6QM4CFC10E58438267A8349C02BA1D8A19EB.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/0/GO/I8WEFD3RY9V3NVQLSU6QM4.uasset'
+[2026.01.26-10.17.09:194][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/0/NB/NWWEVRQSGT6ARVZ8HQLCM9
+[2026.01.26-10.17.09:194][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/NWWEVRQSGT6ARVZ8HQLCM9955B35414A6342F73241C28A5AC368AE.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/0/NB/NWWEVRQSGT6ARVZ8HQLCM9.uasset'
+[2026.01.26-10.17.09:199][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/0/WB/V4ALNTJYOVWM8BU452CKV5
+[2026.01.26-10.17.09:199][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/V4ALNTJYOVWM8BU452CKV5A77D0A8C401AA26980E22EA458FF4CDF.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/0/WB/V4ALNTJYOVWM8BU452CKV5.uasset'
+[2026.01.26-10.17.09:203][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/1/2J/R4MRTH8FEAO7ML1BCJFIZ2
+[2026.01.26-10.17.09:203][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/R4MRTH8FEAO7ML1BCJFIZ218FE14A54D7E2270DB1860BDAB81EF48.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/1/2J/R4MRTH8FEAO7ML1BCJFIZ2.uasset'
+[2026.01.26-10.17.09:209][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/1/63/MG6FOV6QQX2CAZCGF7O9MM
+[2026.01.26-10.17.09:209][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/MG6FOV6QQX2CAZCGF7O9MMA0A8DC2F4C0C1EE0411B99A7F60D4BF0.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/1/63/MG6FOV6QQX2CAZCGF7O9MM.uasset'
+[2026.01.26-10.17.09:214][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/1/JT/XIHYQ8ZTVL6F9GCUZX1AQ2
+[2026.01.26-10.17.09:214][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/XIHYQ8ZTVL6F9GCUZX1AQ21FA63313420AF421342B7C92A5EE98AD.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/1/JT/XIHYQ8ZTVL6F9GCUZX1AQ2.uasset'
+[2026.01.26-10.17.09:217][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/1/OD/YPSPM063O6XAJVKSDHY2JX
+[2026.01.26-10.17.09:217][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/YPSPM063O6XAJVKSDHY2JX7CC041DB4EDD17F2022E2C8C3422C0DB.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/1/OD/YPSPM063O6XAJVKSDHY2JX.uasset'
+[2026.01.26-10.17.09:221][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/1/QL/31H7DJTVWEX04CCMX5U1SN
+[2026.01.26-10.17.09:221][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/31H7DJTVWEX04CCMX5U1SNE4F087044D7FDDDFBFB547A50863E693.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/1/QL/31H7DJTVWEX04CCMX5U1SN.uasset'
+[2026.01.26-10.17.09:224][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/1/RN/55P1SMQLAF7OK6300D5I8N
+[2026.01.26-10.17.09:224][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/55P1SMQLAF7OK6300D5I8N7027EF88450692518290928027321706.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/1/RN/55P1SMQLAF7OK6300D5I8N.uasset'
+[2026.01.26-10.17.09:228][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/3/0O/4IRR0TBO7VGKMMYSZRQTB1
+[2026.01.26-10.17.09:228][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/4IRR0TBO7VGKMMYSZRQTB1355024CF4034D016C7867AA755318779.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/3/0O/4IRR0TBO7VGKMMYSZRQTB1.uasset'
+[2026.01.26-10.17.09:232][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/3/AI/0XWE3RNM2XQC0ST1KXG02O
+[2026.01.26-10.17.09:232][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/0XWE3RNM2XQC0ST1KXG02OAAE2978A411BBB07FBDC7BB16D2701ED.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/3/AI/0XWE3RNM2XQC0ST1KXG02O.uasset'
+[2026.01.26-10.17.09:235][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/3/C8/Z38FT77DKZLKDXTQ7PZNM4
+[2026.01.26-10.17.09:236][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/Z38FT77DKZLKDXTQ7PZNM41E54AD454B03132BA38566B4A238CD9C.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/3/C8/Z38FT77DKZLKDXTQ7PZNM4.uasset'
+[2026.01.26-10.17.09:239][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/3/CP/XRLOR3HVYVHJA3N9PKGXZH
+[2026.01.26-10.17.09:239][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/XRLOR3HVYVHJA3N9PKGXZHA56B9B9B44B041C14CBFF499CCB0C448.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/3/CP/XRLOR3HVYVHJA3N9PKGXZH.uasset'
+[2026.01.26-10.17.09:243][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/3/YY/ZEL6NJUQJU43LAD9X3NXTT
+[2026.01.26-10.17.09:243][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/ZEL6NJUQJU43LAD9X3NXTT0DE2896141FEA9CBF1D61D86EACB07FB.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/3/YY/ZEL6NJUQJU43LAD9X3NXTT.uasset'
+[2026.01.26-10.17.09:246][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/4/CR/SRVPLA8UNZ8XIIP0E036DI
+[2026.01.26-10.17.09:246][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/SRVPLA8UNZ8XIIP0E036DI9525032B4A3A62F8A04011A5CA2EF9B5.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/4/CR/SRVPLA8UNZ8XIIP0E036DI.uasset'
+[2026.01.26-10.17.09:251][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/4/G2/DXY1ROMU8NVTUPH999VNGV
+[2026.01.26-10.17.09:251][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/DXY1ROMU8NVTUPH999VNGV962B684147C25B8BFC1D11AF4ECA513B.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/4/G2/DXY1ROMU8NVTUPH999VNGV.uasset'
+[2026.01.26-10.17.09:255][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/4/PT/ZXUQMNLL9GZ2UNQ5D0R4A4
+[2026.01.26-10.17.09:256][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/ZXUQMNLL9GZ2UNQ5D0R4A453DCFCD543E8300DE14EAFB146FDC492.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/4/PT/ZXUQMNLL9GZ2UNQ5D0R4A4.uasset'
+[2026.01.26-10.17.09:258][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/5/80/QQN0UFFAA797E1UT4IMD29
+[2026.01.26-10.17.09:258][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/QQN0UFFAA797E1UT4IMD29B99B5B8648CC6BBFBE96A6AD89BA1D6C.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/5/80/QQN0UFFAA797E1UT4IMD29.uasset'
+[2026.01.26-10.17.09:262][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/5/8C/EAHCBN229IT8APJO305AH5
+[2026.01.26-10.17.09:262][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/EAHCBN229IT8APJO305AH5CBC42993419E6F3646BB488FC09D0C3C.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/5/8C/EAHCBN229IT8APJO305AH5.uasset'
+[2026.01.26-10.17.09:266][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/5/DI/1JZHHCOBVQ2F5XRUWSES1X
+[2026.01.26-10.17.09:266][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/1JZHHCOBVQ2F5XRUWSES1X0DD0DB0544656C9A4A95B49BED031CC0.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/5/DI/1JZHHCOBVQ2F5XRUWSES1X.uasset'
+[2026.01.26-10.17.09:269][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/6/0Z/5RQIHCZ9W3UXRGL4LTLQAK
+[2026.01.26-10.17.09:269][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/5RQIHCZ9W3UXRGL4LTLQAK5D4287AE4889F3CBED04D098F4A05C51.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/6/0Z/5RQIHCZ9W3UXRGL4LTLQAK.uasset'
+[2026.01.26-10.17.09:273][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/6/7Z/7EHFAZ5HVWXAWQ04QO5TH0
+[2026.01.26-10.17.09:273][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/7EHFAZ5HVWXAWQ04QO5TH0BF147F7541EC581FCC62228A06B6E352.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/6/7Z/7EHFAZ5HVWXAWQ04QO5TH0.uasset'
+[2026.01.26-10.17.09:277][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/6/AJ/2XZ3RUK0LFB63FVNQE7P5R
+[2026.01.26-10.17.09:277][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/2XZ3RUK0LFB63FVNQE7P5RCF5BFFC04C2F6899240AD1848A438A1F.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/6/AJ/2XZ3RUK0LFB63FVNQE7P5R.uasset'
+[2026.01.26-10.17.09:280][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/6/HC/FI3CQDKJY4J00D2B21FYQZ
+[2026.01.26-10.17.09:280][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/FI3CQDKJY4J00D2B21FYQZD36F9E844E61494B81597DAB92DDA3F2.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/6/HC/FI3CQDKJY4J00D2B21FYQZ.uasset'
+[2026.01.26-10.17.09:288][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/7/5X/6EW8RE9VA2GGHRWK614FCI
+[2026.01.26-10.17.09:288][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/6EW8RE9VA2GGHRWK614FCI3CDD703C4BAA26322109A9BEB51FF1D7.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/7/5X/6EW8RE9VA2GGHRWK614FCI.uasset'
+[2026.01.26-10.17.09:291][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/7/DF/1GID8P6B00XRWKYCXU7HT1
+[2026.01.26-10.17.09:291][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/1GID8P6B00XRWKYCXU7HT1E0BDA50943D7947D19A2579C24EED4BA.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/7/DF/1GID8P6B00XRWKYCXU7HT1.uasset'
+[2026.01.26-10.17.09:295][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/7/GI/GZM47KS5FPIQH5TLSYC1ME
+[2026.01.26-10.17.09:295][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/GZM47KS5FPIQH5TLSYC1ME2AE1C27C4CB1C4CCB719D882A46106F8.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/7/GI/GZM47KS5FPIQH5TLSYC1ME.uasset'
+[2026.01.26-10.17.09:299][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/7/L5/1ZJ54FMA0DAL3I2Q8RFAIB
+[2026.01.26-10.17.09:299][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/1ZJ54FMA0DAL3I2Q8RFAIBABC9FC334F114D147D71A1BA7C934D45.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/7/L5/1ZJ54FMA0DAL3I2Q8RFAIB.uasset'
+[2026.01.26-10.17.09:302][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/7/WS/X084A70TPBKFLJDCV2U5PN
+[2026.01.26-10.17.09:302][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/X084A70TPBKFLJDCV2U5PN0F925EE243B4149EE93898980BCF8E43.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/7/WS/X084A70TPBKFLJDCV2U5PN.uasset'
+[2026.01.26-10.17.09:305][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/8/3M/4ATOKH0ZGPCVBS85MPKAXK
+[2026.01.26-10.17.09:305][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/4ATOKH0ZGPCVBS85MPKAXKD5C0096D44973050C943748D142FCEFC.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/8/3M/4ATOKH0ZGPCVBS85MPKAXK.uasset'
+[2026.01.26-10.17.09:309][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/8/80/RCXALNT3NG94XMV0V6D4XE
+[2026.01.26-10.17.09:309][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/RCXALNT3NG94XMV0V6D4XE990CF77C447C5503ECC951A51A33D4EB.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/8/80/RCXALNT3NG94XMV0V6D4XE.uasset'
+[2026.01.26-10.17.09:314][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/8/CF/ZNIOCRD90Z70MMV9NMW778
+[2026.01.26-10.17.09:314][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/ZNIOCRD90Z70MMV9NMW778389EAD0C49AAE6C62DBAA78200B211BC.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/8/CF/ZNIOCRD90Z70MMV9NMW778.uasset'
+[2026.01.26-10.17.09:316][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/8/CW/6HT16P8P5RAXNJG3EVYWE9
+[2026.01.26-10.17.09:316][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/6HT16P8P5RAXNJG3EVYWE9CB0BDCBA47A74457B202BBADA535F89D.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/8/CW/6HT16P8P5RAXNJG3EVYWE9.uasset'
+[2026.01.26-10.17.09:319][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/8/SZ/D1AHM62WL9TXSNPYQDXQMZ
+[2026.01.26-10.17.09:319][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/D1AHM62WL9TXSNPYQDXQMZ7AB4D9D042200FE32B377CA98EB49D87.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/8/SZ/D1AHM62WL9TXSNPYQDXQMZ.uasset'
+[2026.01.26-10.17.09:323][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/8/Y4/KY9ZXT77SAVGWBRTNCFCSC
+[2026.01.26-10.17.09:323][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/KY9ZXT77SAVGWBRTNCFCSC5990EBCF49AE522019EA7BA6F1AF413F.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/8/Y4/KY9ZXT77SAVGWBRTNCFCSC.uasset'
+[2026.01.26-10.17.09:327][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/8/Z7/W1SXRCM1KAKBJOIZDLHZ47
+[2026.01.26-10.17.09:327][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/W1SXRCM1KAKBJOIZDLHZ47C9E3C54F4554FB6CEE5643B602B6DC4A.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/8/Z7/W1SXRCM1KAKBJOIZDLHZ47.uasset'
+[2026.01.26-10.17.09:330][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/9/6K/53TOYTOLDEUBMS5SLUFP3V
+[2026.01.26-10.17.09:330][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/53TOYTOLDEUBMS5SLUFP3V6BB16AE04752429B77451C93B51D6D4F.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/9/6K/53TOYTOLDEUBMS5SLUFP3V.uasset'
+[2026.01.26-10.17.09:334][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/9/JW/IY5R6I5N0YWU9LYWKXFXH9
+[2026.01.26-10.17.09:335][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/IY5R6I5N0YWU9LYWKXFXH924D78CA3428C7059E5EF71A75B5C3D11.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/9/JW/IY5R6I5N0YWU9LYWKXFXH9.uasset'
+[2026.01.26-10.17.09:337][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/9/OJ/9MHHMH0XHVZ04YDZ7NPC32
+[2026.01.26-10.17.09:337][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/9MHHMH0XHVZ04YDZ7NPC324D4AAA1440329705145113BE5CFB7828.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/9/OJ/9MHHMH0XHVZ04YDZ7NPC32.uasset'
+[2026.01.26-10.17.09:340][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/9/Q2/TOKV0KMMZ7RIQ78R0UEDQL
+[2026.01.26-10.17.09:340][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/TOKV0KMMZ7RIQ78R0UEDQLEE4F228B4308210B780CD3BA9F564208.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/9/Q2/TOKV0KMMZ7RIQ78R0UEDQL.uasset'
+[2026.01.26-10.17.09:343][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/9/VP/FVTPO8KZ0WPMCSQLVJE6O9
+[2026.01.26-10.17.09:343][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/FVTPO8KZ0WPMCSQLVJE6O9B055A1664BCB66A024AA85BC809F0CB4.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/9/VP/FVTPO8KZ0WPMCSQLVJE6O9.uasset'
+[2026.01.26-10.17.09:346][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/A/2W/U0XT0R08XQA6C15NK8ILFA
+[2026.01.26-10.17.09:346][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/U0XT0R08XQA6C15NK8ILFA675277A84D502056274A6BB049660114.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/A/2W/U0XT0R08XQA6C15NK8ILFA.uasset'
+[2026.01.26-10.17.09:349][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/A/91/64ROQWZ22CQVFJMU4XABML
+[2026.01.26-10.17.09:350][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/64ROQWZ22CQVFJMU4XABMLB75DA152416DE79EFE519F8485247180.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/A/91/64ROQWZ22CQVFJMU4XABML.uasset'
+[2026.01.26-10.17.09:352][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/A/RJ/Z7CLKO8GGJ7RXH5PUAF4T4
+[2026.01.26-10.17.09:352][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/Z7CLKO8GGJ7RXH5PUAF4T430EEA0154C9BF60C36631399B00DC819.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/A/RJ/Z7CLKO8GGJ7RXH5PUAF4T4.uasset'
+[2026.01.26-10.17.09:356][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/A/XJ/HL558UUAGCS9HVVOI0S7PX
+[2026.01.26-10.17.09:356][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/HL558UUAGCS9HVVOI0S7PXF7A02A21451BF32B0DC0BBBCD669AA6A.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/A/XJ/HL558UUAGCS9HVVOI0S7PX.uasset'
+[2026.01.26-10.17.09:358][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/B/51/6JKB4DNGJP09QUHY23FHRV
+[2026.01.26-10.17.09:358][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/6JKB4DNGJP09QUHY23FHRV79A687594F07E1581436E8BD54A75B45.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/B/51/6JKB4DNGJP09QUHY23FHRV.uasset'
+[2026.01.26-10.17.09:362][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/B/DD/654T6CAPVSXAN1LXEX71EI
+[2026.01.26-10.17.09:362][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/654T6CAPVSXAN1LXEX71EIAC1B649B44B8033F18676895F12B611F.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/B/DD/654T6CAPVSXAN1LXEX71EI.uasset'
+[2026.01.26-10.17.09:366][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/B/EF/G3O7YJR3QU51OHQGRYB635
+[2026.01.26-10.17.09:366][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/G3O7YJR3QU51OHQGRYB6352906F9C04502316FCC69DA90256DE7D1.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/B/EF/G3O7YJR3QU51OHQGRYB635.uasset'
+[2026.01.26-10.17.09:369][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/B/YQ/KT6JL4FVCNJJ9VFOCSF32J
+[2026.01.26-10.17.09:369][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/KT6JL4FVCNJJ9VFOCSF32J36BC6CC342AF06344FD462A1E7618DD1.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/B/YQ/KT6JL4FVCNJJ9VFOCSF32J.uasset'
+[2026.01.26-10.17.09:372][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/C/P8/0GJ9TLQE2YKOIFZ6YHG33H
+[2026.01.26-10.17.09:372][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/0GJ9TLQE2YKOIFZ6YHG33HE8B45F094289A3DEED4D28A9BEB479B5.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/C/P8/0GJ9TLQE2YKOIFZ6YHG33H.uasset'
+[2026.01.26-10.17.09:376][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/C/VO/VMN4G7K3NKKV6F8HTPHHDB
+[2026.01.26-10.17.09:376][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/VMN4G7K3NKKV6F8HTPHHDB4D23D6B342C63EAB9FE430AFE09A8E6B.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/C/VO/VMN4G7K3NKKV6F8HTPHHDB.uasset'
+[2026.01.26-10.17.09:379][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/C/ZU/PDQ0AB8RLNMVID876FD49G
+[2026.01.26-10.17.09:380][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/PDQ0AB8RLNMVID876FD49G6551921C4DAE18E7BE060DBE0633D21E.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/C/ZU/PDQ0AB8RLNMVID876FD49G.uasset'
+[2026.01.26-10.17.09:385][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/E/MX/R1GV431P5FDO08OFULRA01
+[2026.01.26-10.17.09:385][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/R1GV431P5FDO08OFULRA01831D3AD44FE4908DC3FDDC9269A4E8C7.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/E/MX/R1GV431P5FDO08OFULRA01.uasset'
+[2026.01.26-10.17.09:388][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/E/UE/YUZ9741T50O1SYRX90OB0S
+[2026.01.26-10.17.09:388][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/YUZ9741T50O1SYRX90OB0S0C23043E41666A19E769C6B3B7FC0030.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/E/UE/YUZ9741T50O1SYRX90OB0S.uasset'
+[2026.01.26-10.17.09:391][905]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPersonMap/F/2F/0SPQG8P507LI9VUAFG20OA
+[2026.01.26-10.17.09:392][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/0SPQG8P507LI9VUAFG20OA83AFBA28436BA6299059CC9D2CB9E79D.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalActors__/FirstPersonMap/F/2F/0SPQG8P507LI9VUAFG20OA.uasset'
+[2026.01.26-10.17.09:395][905]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/FirstPersonMap/3/9Y/O1HBCAIOGYKE5W89K0N3EC
+[2026.01.26-10.17.09:397][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/O1HBCAIOGYKE5W89K0N3ECBD6DA427424060A195CED5AAA617E41C.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalObjects__/FirstPersonMap/3/9Y/O1HBCAIOGYKE5W89K0N3EC.uasset'
+[2026.01.26-10.17.09:400][905]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/FirstPersonMap/6/2R/TKXMGQLWGTB6FEH6EYY7NK
+[2026.01.26-10.17.09:400][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/TKXMGQLWGTB6FEH6EYY7NK9EF3DA15401E39786AC270A6E083F0AF.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalObjects__/FirstPersonMap/6/2R/TKXMGQLWGTB6FEH6EYY7NK.uasset'
+[2026.01.26-10.17.09:403][905]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/FirstPersonMap/7/ZX/JUGNISA5MV8V8FE530PDPQ
+[2026.01.26-10.17.09:403][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/JUGNISA5MV8V8FE530PDPQ3635DCD147511AEB9C703CAA938689B3.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalObjects__/FirstPersonMap/7/ZX/JUGNISA5MV8V8FE530PDPQ.uasset'
+[2026.01.26-10.17.09:405][905]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/FirstPersonMap/8/9P/KRNGZ1PU2Y3ACDDE2D2XC5
+[2026.01.26-10.17.09:406][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/KRNGZ1PU2Y3ACDDE2D2XC5414F702E4BAEF8445E64D99D6276B73A.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalObjects__/FirstPersonMap/8/9P/KRNGZ1PU2Y3ACDDE2D2XC5.uasset'
+[2026.01.26-10.17.09:409][905]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/FirstPersonMap/A/JH/8TTAOMHN06NOHWGDJXKH1N
+[2026.01.26-10.17.09:409][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/8TTAOMHN06NOHWGDJXKH1N81116F2A47CEAC39666D5EA549FB9F42.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalObjects__/FirstPersonMap/A/JH/8TTAOMHN06NOHWGDJXKH1N.uasset'
+[2026.01.26-10.17.09:412][905]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/FirstPersonMap/D/PH/WQFJJGR81PTWACYGUC1CP5
+[2026.01.26-10.17.09:413][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/WQFJJGR81PTWACYGUC1CP5C8398BE945350FD48A5CCBBB69638EAC.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalObjects__/FirstPersonMap/D/PH/WQFJJGR81PTWACYGUC1CP5.uasset'
+[2026.01.26-10.17.09:416][905]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/FirstPersonMap/E/2M/ESWAVQBPX1XK2OH2YGVZCM
+[2026.01.26-10.17.09:416][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/ESWAVQBPX1XK2OH2YGVZCM92EFD30845B1322FBAEAAB800091F0D7.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalObjects__/FirstPersonMap/E/2M/ESWAVQBPX1XK2OH2YGVZCM.uasset'
+[2026.01.26-10.17.09:419][905]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/FirstPersonMap/E/ZB/64YLC9YROSMO90SC5KR0PE
+[2026.01.26-10.17.09:419][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/64YLC9YROSMO90SC5KR0PE8220DCD14B89F7E1BA0ACF861823EAD6.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/__ExternalObjects__/FirstPersonMap/E/ZB/64YLC9YROSMO90SC5KR0PE.uasset'
+[2026.01.26-10.17.09:425][905]LogFileHelpers: InternalPromptForCheckoutAndSave took 255 ms
+[2026.01.26-10.17.09:431][905]Message dialog closed, result: Ok, title: Unable to Check Out From Source Control!, text: The following assets could not be successfully checked out from source control:
+/Game/__ExternalActors__/FirstPersonMap/D/0W/E1FKEGVKGOLM7HGLQPCIPO
+/Game/__ExternalActors__/FirstPersonMap/0/0M/LYKU8MRWM4BO3O1FDZBG2U
+/Game/__ExternalActors__/FirstPersonMap/0/7P/QZX5AESKLO855EVPT5JU20
+/Game/__ExternalActors__/FirstPersonMap/0/CL/381LM03PFI8AF9NED1SEV2
+/Game/__ExternalActors__/FirstPersonMap/0/GO/I8WEFD3RY9V3NVQLSU6QM4
+/Game/__ExternalActors__/FirstPersonMap/0/NB/NWWEVRQSGT6ARVZ8HQLCM9
+/Game/__ExternalActors__/FirstPersonMap/0/WB/V4ALNTJYOVWM8BU452CKV5
+/Game/__ExternalActors__/FirstPersonMap/1/2J/R4MRTH8FEAO7ML1BCJFIZ2
+/Game/__ExternalActors__/FirstPersonMap/1/63/MG6FOV6QQX2CAZCGF7O9MM
+/Game/__ExternalActors__/FirstPersonMap/1/JT/XIHYQ8ZTVL6F9GCUZX1AQ2
+/Game/__ExternalActors__/FirstPersonMap/1/OD/YPSPM063O6XAJVKSDHY2JX
+/Game/__ExternalActors__/FirstPersonMap/1/QL/31H7DJTVWEX04CCMX5U1SN
+/Game/__ExternalActors__/FirstPersonMap/1/RN/55P1SMQLAF7OK6300D5I8N
+/Game/__ExternalActors__/FirstPersonMap/3/0O/4IRR0TBO7VGKMMYSZRQTB1
+/Game/__ExternalActors__/FirstPersonMap/3/AI/0XWE3RNM2XQC0ST1KXG02O
+/Game/__ExternalActors__/FirstPersonMap/3/C8/Z38FT77DKZLKDXTQ7PZNM4
+/Game/__ExternalActors__/FirstPersonMap/3/CP/XRLOR3HVYVHJA3N9PKGXZH
+/Game/__ExternalActors__/FirstPersonMap/3/YY/ZEL6NJUQJU43LAD9X3NXTT
+/Game/__ExternalActors__/FirstPersonMap/4/CR/SRVPLA8UNZ8XIIP0E036DI
+/Game/__ExternalActors__/FirstPersonMap/4/G2/DXY1ROMU8NVTUPH999VNGV
+/Game/__ExternalActors__/FirstPersonMap/4/PT/ZXUQMNLL9GZ2UNQ5D0R4A4
+/Game/__ExternalActors__/FirstPersonMap/5/80/QQN0UFFAA797E1UT4IMD29
+/Game/__ExternalActors__/FirstPersonMap/5/8C/EAHCBN229IT8APJO305AH5
+/Game/__ExternalActors__/FirstPersonMap/5/DI/1JZHHCOBVQ2F5XRUWSES1X
+/Game/__ExternalActors__/FirstPersonMap/6/0Z/5RQIHCZ9W3UXRGL4LTLQAK
+/Game/__ExternalActors__/FirstPersonMap/6/7Z/7EHFAZ5HVWXAWQ04QO5TH0
+/Game/__ExternalActors__/FirstPersonMap/6/AJ/2XZ3RUK0LFB63FVNQE7P5R
+/Game/__ExternalActors__/FirstPersonMap/6/HC/FI3CQDKJY4J00D2B21FYQZ
+/Game/__ExternalActors__/FirstPersonMap/7/5X/6EW8RE9VA2GGHRWK614FCI
+/Game/__ExternalActors__/FirstPersonMap/7/DF/1GID8P6B00XRWKYCXU7HT1
+/Game/__ExternalActors__/FirstPersonMap/7/GI/GZM47KS5FPIQH5TLSYC1ME
+/Game/__ExternalActors__/FirstPersonMap/7/L5/1ZJ54FMA0DAL3I2Q8RFAIB
+/Game/__ExternalActors__/FirstPersonMap/7/WS/X084A70TPBKFLJDCV2U5PN
+/Game/__ExternalActors__/FirstPersonMap/8/3M/4ATOKH0ZGPCVBS85MPKAXK
+/Game/__ExternalActors__/FirstPersonMap/8/80/RCXALNT3NG94XMV0V6D4XE
+/Game/__ExternalActors__/FirstPersonMap/8/CF/ZNIOCRD90Z70MMV9NMW778
+/Game/__ExternalActors__/FirstPersonMap/8/CW/6HT16P8P5RAXNJG3EVYWE9
+/Game/__ExternalActors__/FirstPersonMap/8/SZ/D1AHM62WL9TXSNPYQDXQMZ
+/Game/__ExternalActors__/FirstPersonMap/8/Y4/KY9ZXT77SAVGWBRTNCFCSC
+/Game/__ExternalActors__/FirstPersonMap/8/Z7/W1SXRCM1KAKBJOIZDLHZ47
+/Game/__ExternalActors__/FirstPersonMap/9/6K/53TOYTOLDEUBMS5SLUFP3V
+/Game/__ExternalActors__/FirstPersonMap/9/JW/IY5R6I5N0YWU9LYWKXFXH9
+/Game/__ExternalActors__/FirstPersonMap/9/OJ/9MHHMH0XHVZ04YDZ7NPC32
+/Game/__ExternalActors__/FirstPersonMap/9/Q2/TOKV0KMMZ7RIQ78R0UEDQL
+/Game/__ExternalActors__/FirstPersonMap/9/VP/FVTPO8KZ0WPMCSQLVJE6O9
+/Game/__ExternalActors__/FirstPersonMap/A/2W/U0XT0R08XQA6C15NK8ILFA
+/Game/__ExternalActors__/FirstPersonMap/A/91/64ROQWZ22CQVFJMU4XABML
+/Game/__ExternalActors__/FirstPersonMap/A/RJ/Z7CLKO8GGJ7RXH5PUAF4T4
+/Game/__ExternalActors__/FirstPersonMap/A/XJ/HL558UUAGCS9HVVOI0S7PX
+/Game/__ExternalActors__/FirstPersonMap/B/51/6JKB4DNGJP09QUHY23FHRV
+/Game/__ExternalActors__/FirstPersonMap/B/DD/654T6CAPVSXAN1LXEX71EI
+/Game/__ExternalActors__/FirstPersonMap/B/EF/G3O7YJR3QU51OHQGRYB635
+/Game/__ExternalActors__/FirstPersonMap/B/YQ/KT6JL4FVCNJJ9VFOCSF32J
+/Game/__ExternalActors__/FirstPersonMap/C/P8/0GJ9TLQE2YKOIFZ6YHG33H
+/Game/__ExternalActors__/FirstPersonMap/C/VO/VMN4G7K3NKKV6F8HTPHHDB
+/Game/__ExternalActors__/FirstPersonMap/C/ZU/PDQ0AB8RLNMVID876FD49G
+/Game/__ExternalActors__/FirstPersonMap/E/MX/R1GV431P5FDO08OFULRA01
+/Game/__ExternalActors__/FirstPersonMap/E/UE/YUZ9741T50O1SYRX90OB0S
+/Game/__ExternalActors__/FirstPersonMap/F/2F/0SPQG8P507LI9VUAFG20OA
+/Game/__ExternalObjects__/FirstPersonMap/3/9Y/O1HBCAIOGYKE5W89K0N3EC
+/Game/__ExternalObjects__/FirstPersonMap/6/2R/TKXMGQLWGTB6FEH6EYY7NK
+/Game/__ExternalObjects__/FirstPersonMap/7/ZX/JUGNISA5MV8V8FE530PDPQ
+/Game/__ExternalObjects__/FirstPersonMap/8/9P/KRNGZ1PU2Y3ACDDE2D2XC5
+/Game/__ExternalObjects__/FirstPersonMap/A/JH/8TTAOMHN06NOHWGDJXKH1N
+/Game/__ExternalObjects__/FirstPersonMap/D/PH/WQFJJGR81PTWACYGUC1CP5
+/Game/__ExternalObjects__/FirstPersonMap/E/2M/ESWAVQBPX1XK2OH2YGVZCM
+/Game/__ExternalObjects__/FirstPersonMap/E/ZB/64YLC9YROSMO90SC5KR0PE
+[2026.01.26-10.17.09:431][905]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/FirstPersonMap" FILE="../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/FirstPersonMap.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2026.01.26-10.17.09:443][905]LogUObjectHash: Compacting FUObjectHashTables data took   0.58ms
+[2026.01.26-10.17.09:449][905]LogSavePackage: Moving output files for package: /Game/FirstPersonMap
+[2026.01.26-10.17.09:449][905]LogSavePackage: Moving '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Saved/FirstPersonMapBE3D77344C238AE62DFDE78C78CCDC2B.tmp' to '../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/FirstPersonMap.umap'
+[2026.01.26-10.17.09:510][905]LogFileHelpers: Saving map 'FirstPersonMap' took 0.494
+[2026.01.26-10.17.09:510][905]Cmd: MAP LOAD FILE="../../../../../../Solid-Principle/AI-Avatar/AI_Avatar/Content/FirstPersonMap.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=3
+[2026.01.26-10.17.09:510][905]LightingResults: New page: Lighting Build
+[2026.01.26-10.17.09:510][905]LoadErrors: New page: Loading map: FirstPersonMap.umap
+[2026.01.26-10.17.09:515][905]LogWorld: UWorld::CleanupWorld for FirstPersonMap, bSessionEnded=true, bCleanupResources=true
+[2026.01.26-10.17.09:515][905]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.26-10.17.09:521][905]LogContentBundle: [Container: FirstPersonMap] Deleting container.
+[2026.01.26-10.17.09:521][905]MapCheck: New page: Map Check
+[2026.01.26-10.17.09:521][905]LightingResults: New page: Lighting Build
+[2026.01.26-10.17.09:533][905]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.01.26-10.17.09:538][905]LogUObjectHash: Compacting FUObjectHashTables data took   0.70ms
+[2026.01.26-10.17.09:540][905]LogWorld: UWorld::CleanupWorld for FirstPersonMap, bSessionEnded=true, bCleanupResources=true
+[2026.01.26-10.17.09:540][905]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.26-10.17.09:552][905]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2026.01.26-10.17.09:561][905]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2026.01.26-10.17.09:573][905]LogAudio: Display: Audio Device (ID: 1) registered with world 'FirstPersonMap'.
+[2026.01.26-10.17.09:574][905]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2026.01.26-10.17.09:574][905]LogAIModule: Creating AISystem for world FirstPersonMap
+[2026.01.26-10.17.09:575][905]LogWorldPartition: ULevel::OnLevelLoaded(FirstPersonMap)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, bIsValidLevelInstance=0, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=0)
+[2026.01.26-10.17.09:575][905]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.01.26-10.17.09:575][905]LogWorldPartition: UWorldPartition::Initialize(Asset=FirstPersonMap, IsEditor=1, bPIEWorldTravel=0 IsGame=0, IsCooking=0)
+[2026.01.26-10.17.09:625][905]LogContentBundle: [Container: FirstPersonMap] Creating new contrainer.
+[2026.01.26-10.17.09:625][905]LogWorldPartition: Display: WorldPartition initialize took 51 ms (total: 1.09 sec)
+[2026.01.26-10.17.09:640][905]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.01.26-10.17.09:654][905]LogUObjectHash: Compacting FUObjectHashTables data took   0.57ms
+[2026.01.26-10.17.09:660][905]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.01.26-10.17.09:661][905]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0,428ms to complete.
+[2026.01.26-10.17.09:661][905]LogFileHelpers: Loading map 'FirstPersonMap' took 0.151
+[2026.01.26-10.17.09:666][905]AssetCheck: New page: Asset Save: multiple assets
+[2026.01.26-10.17.09:666][905]LogContentValidation: Display: Validating /Script/Engine.World /Game/FirstPersonMap.FirstPersonMap
+[2026.01.26-10.17.09:666][905]LogContentValidation: Display: Validating /Script/Engine.PostProcessVolume /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.PostProcessVolume_0
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_UAID_A4AE111137DC5EFB00_2001720423
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.SkyAtmosphere /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.SkyAtmosphere_0
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_29
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_38
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_36
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_27
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_28
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_10
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_35
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_51
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_37
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_16
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_31
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_32
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_19
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_18
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.PlayerStart /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.PlayerStart_0
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_46
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_8
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_14
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_44
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_41
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_30
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_49
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_0
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_43
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_22
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_21
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_17
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_4
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_34
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.SkyLight /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.SkyLight_0
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_33
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Game/FirstPerson/Blueprints/BP_Pickup_Rifle.BP_Pickup_Rifle_C /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.BP_Rifle_C_1
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_15
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_24
+[2026.01.26-10.17.09:667][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_42
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.WorldPartitionMiniMap /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.WorldPartitionMiniMap_0
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_47
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_5
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_1
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_3
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_6
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.TextRenderActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.TextRenderActor_1
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_50
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_40
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_23
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_12
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_25
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.DirectionalLight /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.DirectionalLight_1
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_45
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.VolumetricCloud /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.VolumetricCloud_0
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.ExponentialHeightFog /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.ExponentialHeightFog_0
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_26
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_13
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.ActorFolder /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.ActorFolder_UID_0BA5F0A0-4EADB18E-70D5B180-D08FA34B
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.ActorFolder /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.ActorFolder_UID_98EA6984-416B46BD-4E6349A7-D9A13307
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.ActorFolder /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.ActorFolder_UID_0C5AB369-45998C19-C9EA9283-402A8E02
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.ActorFolder /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.ActorFolder_UID_5710F103-4B6DC7FB-D588718E-283EB93C
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.ActorFolder /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.ActorFolder_UID_D00C3F32-4D055BED-943FA6B0-235C7FA2
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.ActorFolder /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.ActorFolder_UID_275232DB-4A90E8B2-799B29BD-69C59B9E
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.ActorFolder /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.ActorFolder_UID_9AEEADCB-4DC6C647-D6E7C0B4-EDA1744F
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.ActorFolder /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.ActorFolder_UID_6C02BB50-4B69D1F3-D7A624B1-30C18E5B
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.WorldDataLayers /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.WorldDataLayers
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_20
+[2026.01.26-10.17.09:668][905]LogContentValidation: Display: Validating /Script/Engine.StaticMeshActor /Game/FirstPersonMap.FirstPersonMap:PersistentLevel.StaticMeshActor_9
+[2026.01.26-10.17.17:260][966]LogDerivedDataCache: C:/Users/Jude/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:07.537 and deleted 0 files with total size 0 MiB. Scanned 4129 files in 4106 folders with total size 939 MiB.
+[2026.01.26-10.18.16:733][331]LogSlate: Window 'Plugins' being destroyed
+[2026.01.26-10.18.16:886][331]LogSlate: Window 'Plugins' being destroyed
+[2026.01.26-10.18.16:886][331]LogDirectoryWatcher: A directory notification for '../../../Engine/Plugins/' was aborted.
